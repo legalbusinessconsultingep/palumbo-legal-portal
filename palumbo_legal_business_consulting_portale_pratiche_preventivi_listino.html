@@ -1,0 +1,2621 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Palumbo Legal &amp; Business Consulting — Dott. Emiliano Palumbo (Olbia)</title>
+  <!-- Font Inter e Cormorant Garamond per un'estetica istituzionale, sobria e leggibile -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+            serif: ['Cormorant Garamond', 'Georgia', 'serif']
+          },
+          colors: {
+            alabaster: '#F8F7F4',
+            surface: '#FFFFFF',
+            borderstone: '#E3DEC9',
+            navy: '#0F2342',
+            navylight: '#193561',
+            gold: '#C5A059',
+            goldlight: '#E2C48D',
+            teal: '#145369',
+            forest: '#1E6B4B',
+            amberpay: '#B45309',
+            crimson: '#8B2635',
+            ink: '#17202A',
+            muted: '#5A6577'
+          },
+          boxShadow: {
+            soft: '0 4px 20px -2px rgba(15, 35, 66, 0.06), 0 1px 3px 0 rgba(15, 35, 66, 0.04)',
+            elevated: '0 14px 36px -8px rgba(15, 35, 66, 0.16)'
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      background-color: #F8F7F4;
+      color: #17202A;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    }
+    .brand-display {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+    .tab-active {
+      background-color: #0F2342;
+      color: #FFFFFF;
+      border-color: #0F2342;
+    }
+    .tab-inactive {
+      background-color: #FFFFFF;
+      color: #0F2342;
+      border-color: #E3DEC9;
+    }
+    .tab-inactive:hover {
+      background-color: #F2EFE8;
+      border-color: #C5A059;
+    }
+    @media print {
+      .no-print {
+        display: none !important;
+      }
+      body {
+        background: #FFFFFF !important;
+      }
+      .print-card {
+        box-shadow: none !important;
+        border: 1px solid #CBD5E1 !important;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-gold/30 selection:text-navy">
+
+  <!-- Toast di notifica non bloccante -->
+  <div id="toast-container" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 max-w-sm w-full px-4 sm:px-0 pointer-events-none no-print"></div>
+
+  <!-- ===================================================================== -->
+  <!-- HEADER ESTESO ISTITUZIONALE + EMBLEMA GIURISTA D'IMPRESA (ORO/BLU)   -->
+  <!-- ===================================================================== -->
+  <header class="bg-navy text-white border-b-2 border-gold shadow-elevated no-print">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-5 pb-4">
+      <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-5">
+
+        <!-- Blocco Identità Esteso: Emblema SVG Oro su Blu Notte + Titolo + Dott. Emiliano Palumbo -->
+        <div class="flex items-start sm:items-center gap-4">
+          <!-- Emblema SVG Geometrico/Araldico del Giurista d'Impresa: Bilancia, Compasso/Colonna & Stella in Oro su Blu Notte -->
+          <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl bg-navylight border-2 border-gold flex items-center justify-center shrink-0 shadow-soft">
+            <svg class="w-11 h-11 sm:w-13 sm:h-13 text-goldlight" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Emblema Giurista d'Impresa">
+              <!-- Scudo / Cornice geometrica di rigore e tutela -->
+              <path d="M32 6L52 14.5V30.5C52 43.2 43.5 52.8 32 58C20.5 52.8 12 43.2 12 30.5V14.5L32 6Z" stroke="#C5A059" stroke-width="2" fill="#0F2342" fill-opacity="0.55" />
+              <!-- Stella polare di orientamento in alto -->
+              <path d="M32 12L33.8 16.2L38 18L33.8 19.8L32 24L30.2 19.8L26 18L30.2 16.2L32 12Z" fill="#E2C48D" />
+              <!-- Asse verticale / colonna d'impresa -->
+              <line x1="32" y1="24" x2="32" y2="48" stroke="#E2C48D" stroke-width="2.1" stroke-linecap="round" />
+              <!-- Braccio della bilancia / equilibrio contrattuale -->
+              <line x1="18" y1="29" x2="46" y2="29" stroke="#E2C48D" stroke-width="2.1" stroke-linecap="round" />
+              <!-- Piatto sinistro -->
+              <path d="M18 29L13.5 38H22.5L18 29Z" stroke="#C5A059" stroke-width="1.6" />
+              <path d="M13.5 38C13.5 40.6 15.5 42.5 18 42.5C20.5 42.5 22.5 40.6 22.5 38" stroke="#E2C48D" stroke-width="1.7" stroke-linecap="round" />
+              <!-- Piatto destro -->
+              <path d="M46 29L41.5 38H50.5L46 29Z" stroke="#C5A059" stroke-width="1.6" />
+              <path d="M41.5 38C41.5 40.6 43.5 42.5 46 42.5C48.5 42.5 50.5 40.6 50.5 38" stroke="#E2C48D" stroke-width="1.7" stroke-linecap="round" />
+              <!-- Base solida -->
+              <line x1="24" y1="48" x2="40" y2="48" stroke="#E2C48D" stroke-width="2.2" stroke-linecap="round" />
+            </svg>
+          </div>
+
+          <div class="space-y-1">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold tracking-wider uppercase bg-gold/20 text-goldlight border border-gold/45">
+                L. 4/2013 · Olbia
+              </span>
+              <span class="text-xs text-slate-300">Consulenza Stragiudiziale · Impresa · CAF &amp; Patronato AISOP</span>
+            </div>
+            <h1 class="brand-display text-2xl sm:text-4xl font-bold tracking-wide text-white leading-tight uppercase">
+              Palumbo Legal &amp; Business Consulting
+            </h1>
+            <p class="text-xs sm:text-sm text-slate-200 leading-snug">
+              Titolare e Consulente: <strong class="text-goldlight font-semibold underline decoration-gold/80 decoration-2 underline-offset-4">Dott. Emiliano Palumbo</strong>
+              <span class="hidden sm:inline mx-2 text-gold">•</span>
+              <span class="block sm:inline text-slate-300 text-xs">Valutazione preliminare aperta a ogni problematica · Deviazione a partner previa comunicazione</span>
+            </p>
+          </div>
+        </div>
+
+        <!-- Badge riepilogo rapido studio -->
+        <div class="flex flex-wrap lg:flex-col items-start lg:items-end justify-between gap-2 text-xs bg-navylight/80 border border-gold/30 rounded-xl px-4 py-3 shrink-0">
+          <div class="flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+            <span class="font-semibold text-white">Sportello Digitale &amp; Olbia</span>
+          </div>
+          <div class="text-slate-300">Prima consulenza conoscitiva: <strong class="text-goldlight">Gratuita (€0)</strong></div>
+          <div class="text-slate-400 text-[11px]">Successive &amp; pratiche a listino / preventivo</div>
+        </div>
+      </div>
+
+      <!-- Barra di Navigazione Principale (4 Viste) -->
+      <nav aria-label="Navigazione principale" class="mt-5 pt-3 border-t border-white/15 flex flex-wrap items-center gap-2">
+        <button
+          id="nav-nuova"
+          type="button"
+          onclick="switchView('nuova')"
+          class="nav-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold border transition cursor-pointer tab-active"
+        >
+          1. Nuova Richiesta
+        </button>
+        <button
+          id="nav-servizi"
+          type="button"
+          onclick="switchView('servizi')"
+          class="nav-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold border transition cursor-pointer tab-inactive"
+        >
+          2. Servizi, Perimetro &amp; Listino
+        </button>
+        <button
+          id="nav-stato"
+          type="button"
+          onclick="switchView('stato')"
+          class="nav-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold border transition cursor-pointer tab-inactive"
+        >
+          3. Stato Pratica &amp; Pagamenti
+        </button>
+        <button
+          id="nav-consulente"
+          type="button"
+          onclick="switchView('consulente')"
+          class="nav-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold border transition cursor-pointer tab-inactive flex items-center gap-2"
+        >
+          <span>4. Area Consulente</span>
+          <span id="consultant-badge-count" class="px-2 py-0.5 text-[11px] rounded-full bg-gold text-navy font-bold">0</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- CORPO PRINCIPALE                                                       -->
+  <!-- ===================================================================== -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8">
+
+    <!-- =================================================================== -->
+    <!-- VISTA 1: NUOVA RICHIESTA (PAGINA PUBBLICA RAPIDA)                    -->
+    <!-- =================================================================== -->
+    <section id="view-nuova" class="space-y-6">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+
+        <!-- Colonna Sinistra: Form Rapido Richiesta -->
+        <div class="lg:col-span-8 bg-surface rounded-2xl border border-borderstone shadow-soft p-5 sm:p-7 space-y-6">
+          <div class="border-b border-borderstone pb-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+            <div>
+              <h2 class="text-xl sm:text-2xl font-bold text-navy tracking-tight">Invia una richiesta di consulenza o pratica</h2>
+              <p class="text-xs sm:text-sm text-muted mt-1">
+                Compilazione rapida senza registrazione. Il sistema verifica automaticamente l'email per la regola della prima consulenza gratuita.
+              </p>
+            </div>
+            <button
+              type="button"
+              onclick="switchView('servizi')"
+              class="text-xs font-semibold text-teal hover:underline shrink-0 cursor-pointer"
+            >
+              Consulta servizi &amp; listino →
+            </button>
+          </div>
+
+          <!-- Banner Riconoscimento Automatico Prima Consulenza / Consulenza Successiva -->
+          <div id="first-consult-banner" class="rounded-2xl border p-4 transition-all duration-200 bg-forest/5 border-forest/30">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div class="space-y-1">
+                <div class="flex items-center gap-2 flex-wrap">
+                  <span id="first-consult-badge" class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-bold bg-forest text-white">
+                    Prima consulenza gratuita (€0)
+                  </span>
+                  <span id="first-consult-counter-text" class="text-xs font-medium text-muted">
+                    Inserisci l'email per verificare lo storico richieste
+                  </span>
+                </div>
+                <p id="first-consult-desc" class="text-xs sm:text-sm text-ink/90 leading-relaxed">
+                  Per un nuovo contatto o una nuova email, il primo orientamento conoscitivo è <strong>gratuito (€0)</strong>. Le consulenze o prestazioni successive saranno a pagamento secondo listino o preventivo.
+                </p>
+              </div>
+              <div id="estimated-amount-box" class="sm:text-right shrink-0 bg-surface/90 rounded-xl px-3.5 py-2 border border-borderstone">
+                <div class="text-[11px] uppercase tracking-wider text-muted font-semibold">Importo stimato</div>
+                <div id="estimated-amount-value" class="text-lg font-bold text-forest">€0</div>
+              </div>
+            </div>
+          </div>
+
+          <form id="new-request-form" onsubmit="handleCreateTicket(event)" class="space-y-5">
+            <!-- Dati anagrafici e contatto -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="req-name" class="block text-xs font-semibold uppercase tracking-wider text-navy mb-1.5">
+                  Nome e cognome <span class="text-crimson">*</span>
+                </label>
+                <input
+                  id="req-name"
+                  type="text"
+                  required
+                  placeholder="Es. Marco Chessa"
+                  class="w-full rounded-xl border border-borderstone bg-alabaster/60 px-3.5 py-2.5 text-sm text-ink focus:bg-surface focus:border-navy focus:outline-none transition"
+                />
+              </div>
+
+              <div>
+                <label for="req-email" class="block text-xs font-semibold uppercase tracking-wider text-navy mb-1.5">
+                  Email <span class="text-crimson">*</span>
+                </label>
+                <input
+                  id="req-email"
+                  type="email"
+                  required
+                  oninput="evaluateClientEligibility()"
+                  placeholder="nome@esempio.it"
+                  class="w-full rounded-xl border border-borderstone bg-alabaster/60 px-3.5 py-2.5 text-sm text-ink focus:bg-surface focus:border-navy focus:outline-none transition"
+                />
+              </div>
+
+              <div>
+                <label for="req-phone" class="block text-xs font-semibold uppercase tracking-wider text-navy mb-1.5">
+                  Telefono <span class="text-crimson">*</span>
+                </label>
+                <input
+                  id="req-phone"
+                  type="tel"
+                  required
+                  placeholder="+39 340 0000000"
+                  class="w-full rounded-xl border border-borderstone bg-alabaster/60 px-3.5 py-2.5 text-sm text-ink focus:bg-surface focus:border-navy focus:outline-none transition"
+                />
+              </div>
+
+              <div>
+                <label for="req-company" class="block text-xs font-semibold uppercase tracking-wider text-navy mb-1.5">
+                  Eventuale azienda / ente
+                </label>
+                <input
+                  id="req-company"
+                  type="text"
+                  placeholder="Es. Gallura Hospitality S.r.l. o Privato"
+                  class="w-full rounded-xl border border-borderstone bg-alabaster/60 px-3.5 py-2.5 text-sm text-ink focus:bg-surface focus:border-navy focus:outline-none transition"
+                />
+              </div>
+            </div>
+
+            <!-- Dichiarazione / Logica Prima Consulenza vs Successiva -->
+            <div>
+              <label for="req-consult-mode" class="block text-xs font-semibold uppercase tracking-wider text-navy mb-1.5">
+                Inquadramento consulenza (automatico da storico email, modificabile se necessario)
+              </label>
+              <select
+                id="req-consult-mode"
+                onchange="handleConsultModeChange()"
+                class="w-full rounded-xl border border-borderstone bg-alabaster/60 px-3.5 py-2.5 text-sm text-ink font-medium focus:bg-surface focus:border-navy focus:outline-none transition"
+              >
+                <option value="auto_first">Prima consulenza / primo orientamento conoscitivo — Gratuita (€0 per nuovo cliente)</option>
+                <option value="subsequent_paid">Consulenza / prestazione successiva o specifica — A pagamento</option>
+              </select>
+            </div>
+
+            <!-- Categoria della richiesta -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="req-category" class="block text-xs font-semibold uppercase tracking-wider text-navy mb-1.5">
+                  Categoria della richiesta <span class="text-crimson">*</span>
+                </label>
+                <select
+                  id="req-category"
+                  onchange="handleCategoryChange()"
+                  class="w-full rounded-xl border border-borderstone bg-alabaster/60 px-3.5 py-2.5 text-sm text-ink font-medium focus:bg-surface focus:border-navy focus:outline-none transition"
+                >
+                  <option value="prima_consulenza">Prima consulenza / orientamento stragiudiziale (Gratuita 1° contatto)</option>
+                  <option value="giuridico_amm">Consulenza Giuridico-Amministrativa stragiudiziale (A pagamento)</option>
+                  <option value="lavoro_hr">Lavoro e HR (A pagamento)</option>
+                  <option value="caf_patronato">CAF &amp; Patronato AISOP (Tariffa indicativa o gratuita ove applicabile)</option>
+                  <option value="partner_legale_tributario">Segnalazione per studio legale o tributario partner</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="req-urgency" class="block text-xs font-semibold uppercase tracking-wider text-navy mb-1.5">
+                  Urgenza <span class="text-crimson">*</span>
+                </label>
+                <select
+                  id="req-urgency"
+                  class="w-full rounded-xl border border-borderstone bg-alabaster/60 px-3.5 py-2.5 text-sm text-ink font-medium focus:bg-surface focus:border-navy focus:outline-none transition"
+                >
+                  <option value="Bassa">Bassa — Valutazione ordinaria</option>
+                  <option value="Media" selected>Media — Riscontro nei tempi dello studio</option>
+                  <option value="Alta">Alta — Scadenza o criticità ravvicinata</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Sottosezione dinamica CAF & Patronato AISOP -->
+            <div id="caf-subservice-wrapper" class="hidden rounded-xl bg-teal/5 border border-teal/25 p-4 space-y-2">
+              <label for="req-caf-subservice" class="block text-xs font-bold uppercase tracking-wider text-teal">
+                Tipologia pratica CAF &amp; Patronato AISOP
+              </label>
+              <select
+                id="req-caf-subservice"
+                onchange="evaluateClientEligibility()"
+                class="w-full rounded-xl border border-teal/30 bg-surface px-3.5 py-2 text-sm text-ink font-medium focus:border-teal focus:outline-none"
+              >
+                <option value="ISEE / DSU / Assegno Unico">ISEE / DSU / Assegno Unico (tariffa indicativa €15 — o gratuita ove applicabile)</option>
+                <option value="730 / Redditi PF">Modello 730 / Redditi PF (tariffa indicativa €50 — o gratuita ove applicabile)</option>
+                <option value="NASpI / Pensioni / RED / ICRIC / Invalidità civile">NASpI / Pensioni / RED / ICRIC / Invalidità civile (gratuita per legge/convenzione o da preventivo)</option>
+              </select>
+              <p class="text-[11px] text-teal/90">
+                Nota: l'eventuale gratuità per legge o convenzione viene verificata in fase di istruttoria della pratica.
+              </p>
+            </div>
+
+            <!-- Descrizione sintetica del caso -->
+            <div>
+              <label for="req-description" class="block text-xs font-semibold uppercase tracking-wider text-navy mb-1.5">
+                Descrizione sintetica del caso o della problematica <span class="text-crimson">*</span>
+              </label>
+              <textarea
+                id="req-description"
+                rows="4"
+                required
+                placeholder="Descrivi brevemente la situazione, l'esigenza o la problematica su cui desideri una valutazione..."
+                class="w-full rounded-xl border border-borderstone bg-alabaster/60 px-3.5 py-2.5 text-sm text-ink focus:bg-surface focus:border-navy focus:outline-none transition"
+              ></textarea>
+            </div>
+
+            <!-- Note documentali o allegati testuali -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="req-doc-notes" class="block text-xs font-semibold uppercase tracking-wider text-navy mb-1.5">
+                  Note documentali / testo incollato
+                </label>
+                <textarea
+                  id="req-doc-notes"
+                  rows="3"
+                  placeholder="Incolla qui estratti di contratti, lettere, comunicazioni, date o elenco documenti disponibili..."
+                  class="w-full rounded-xl border border-borderstone bg-alabaster/60 px-3.5 py-2.5 text-sm text-ink focus:bg-surface focus:border-navy focus:outline-none transition"
+                ></textarea>
+              </div>
+              <div>
+                <label for="req-file-names" class="block text-xs font-semibold uppercase tracking-wider text-navy mb-1.5">
+                  Allega riferimenti file / documenti
+                </label>
+                <input
+                  id="req-file-names"
+                  type="file"
+                  multiple
+                  class="block w-full text-xs text-muted file:mr-3 file:py-2 file:px-3 file:rounded-xl file:border-0 file:text-xs file:font-semibold file:bg-navy file:text-white hover:file:bg-navylight cursor-pointer"
+                />
+                <p class="text-[11px] text-muted mt-2">
+                  Vengono registrati i nomi e i metadati dei file selezionati (nessun caricamento su server esterno in modalità locale).
+                </p>
+              </div>
+            </div>
+
+            <!-- Avviso obbligatorio L. 4/2013 & Perimetro di valutazione / deviazione -->
+            <div class="rounded-xl bg-alabaster border border-gold/50 p-4 space-y-2.5">
+              <div class="text-xs font-bold uppercase tracking-wider text-navy">
+                Informativa sul perimetro dell'attività (L. 4/2013) e deviazione ai partner
+              </div>
+              <p class="text-xs text-ink/90 leading-relaxed">
+                L'attività del <strong>Dott. Emiliano Palumbo (Palumbo Legal &amp; Business Consulting)</strong> è svolta in ambito <strong>stragiudiziale, di consulenza aziendale/organizzativa e di pratiche CAF/Patronato AISOP</strong> ai sensi della <strong>L. 4/2013</strong>. Puoi sottoporre a valutazione iniziale <strong>qualsiasi problematica</strong>: ciò che rientra nel perimetro viene trattato direttamente, mentre ciò che richiede <strong>rappresentanza o difesa diretta in giudizio</strong>, <strong>calcolo/elaborazione cedolini paga</strong> o <strong>consulenza tributaria/fiscale avanzata</strong> è escluso dallo svolgimento diretto e viene <strong>segnalato o deviato a professionisti o studi partner abilitati previa comunicazione e consenso</strong>.
+              </p>
+              <label class="flex items-start gap-2.5 pt-1 cursor-pointer">
+                <input
+                  id="req-consent"
+                  type="checkbox"
+                  required
+                  class="mt-0.5 rounded border-borderstone text-navy focus:ring-navy"
+                />
+                <span class="text-xs font-medium text-navy">
+                  Dichiaro di aver preso visione dell'informativa stragiudiziale (L. 4/2013), del perimetro dei servizi e della regola di deviazione ai professionisti partner previa comunicazione.
+                </span>
+              </label>
+            </div>
+
+            <!-- Pulsanti submit -->
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pt-1">
+              <button
+                type="submit"
+                class="w-full sm:w-auto px-6 py-3 rounded-xl bg-navy hover:bg-navylight text-white font-semibold text-sm shadow-soft transition cursor-pointer"
+              >
+                Invia Richiesta allo Studio
+              </button>
+              <span class="text-xs text-muted">
+                Riceverai subito un <strong>Codice Pratica</strong> per seguire risposta, preventivo e pagamento.
+              </span>
+            </div>
+          </form>
+
+          <!-- Box di conferma immediata dopo l'invio -->
+          <div id="ticket-created-box" class="hidden rounded-2xl bg-forest/10 border border-forest/35 p-5 space-y-3">
+            <div class="flex items-center justify-between gap-2 flex-wrap">
+              <span class="text-sm font-bold text-forest">Richiesta registrata correttamente</span>
+              <span id="created-ticket-code" class="px-3 py-1 rounded-lg bg-surface border border-forest/30 font-mono text-xs font-bold text-navy"></span>
+            </div>
+            <p id="created-ticket-summary" class="text-xs sm:text-sm text-ink/90"></p>
+            <div class="flex flex-wrap gap-2 pt-1">
+              <button
+                type="button"
+                onclick="goToCreatedTicketStatus()"
+                class="px-4 py-2 rounded-xl bg-navy text-white text-xs font-semibold hover:bg-navylight transition cursor-pointer"
+              >
+                Apri Stato Pratica &amp; Pagamenti
+              </button>
+              <button
+                type="button"
+                onclick="resetNewRequestForm()"
+                class="px-4 py-2 rounded-xl bg-surface text-navy border border-borderstone text-xs font-semibold hover:bg-alabaster transition cursor-pointer"
+              >
+                Nuova richiesta
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Colonna Destra: Regole, Valutazione Universale & Estratto Listino -->
+        <aside class="lg:col-span-4 space-y-5">
+          <div class="bg-surface rounded-2xl border border-borderstone p-5 sm:p-6 shadow-soft space-y-4">
+            <h3 class="text-sm font-bold text-navy uppercase tracking-wider">Come funziona la valutazione</h3>
+            <ul class="space-y-3 text-xs sm:text-sm text-ink/90">
+              <li class="flex gap-2.5">
+                <span class="w-5 h-5 rounded-full bg-gold/25 text-navy font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">1</span>
+                <span><strong>Qualsiasi problematica a valutazione:</strong> puoi sottoporre il caso per inquadrare fattibilità, rischi e percorso.</span>
+              </li>
+              <li class="flex gap-2.5">
+                <span class="w-5 h-5 rounded-full bg-gold/25 text-navy font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">2</span>
+                <span><strong>Prima consulenza gratuita (€0):</strong> riconosciuta automaticamente per nuova email/utente; le successive sono a pagamento.</span>
+              </li>
+              <li class="flex gap-2.5">
+                <span class="w-5 h-5 rounded-full bg-gold/25 text-navy font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">3</span>
+                <span><strong>Deviazione trasparente ai partner:</strong> se serve giudizio, cedolini paga o consulenza fiscale avanzata, ti segnalo il partner abilitato previa comunicazione.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="bg-surface rounded-2xl border border-borderstone p-5 sm:p-6 shadow-soft space-y-3">
+            <div class="flex items-center justify-between">
+              <h3 class="text-sm font-bold text-navy uppercase tracking-wider">Listino di riferimento</h3>
+              <button type="button" onclick="switchView('servizi')" class="text-xs font-semibold text-teal hover:underline cursor-pointer">
+                Vedi tutto
+              </button>
+            </div>
+            <div id="public-rates-list" class="divide-y divide-borderstone text-xs"></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- VISTA 2: SERVIZI, PERIMETRO DI VALUTAZIONE & LISTINO PREZZI COMPLETO -->
+    <!-- =================================================================== -->
+    <section id="view-servizi" class="hidden space-y-8">
+
+      <!-- Intestazione Sezione -->
+      <div class="bg-surface rounded-2xl border border-borderstone p-6 sm:p-7 shadow-soft">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+          <div class="space-y-1.5 max-w-3xl">
+            <span class="text-xs font-bold uppercase tracking-wider text-gold">Perimetro Professionale · L. 4/2013 &amp; CAF/Patronato AISOP</span>
+            <h2 class="brand-display text-2xl sm:text-3xl font-bold text-navy">
+              Servizi per Categoria, Valutazione di Ogni Problematica e Listino Prezzi
+            </h2>
+            <p class="text-xs sm:text-sm text-muted leading-relaxed">
+              Puoi richiedere una valutazione su <strong>qualsiasi problematica</strong>. Dove arriva la consulenza diretta dello studio, dove scatta la deviazione ai professionisti partner (sempre <strong>previa comunicazione</strong>) e quali sono le tariffe indicative o a preventivo.
+            </p>
+          </div>
+          <button
+            type="button"
+            onclick="switchView('nuova')"
+            class="px-5 py-2.5 rounded-xl bg-navy hover:bg-navylight text-white text-xs sm:text-sm font-semibold shadow-soft shrink-0 cursor-pointer"
+          >
+            Richiedi Valutazione Ora
+          </button>
+        </div>
+      </div>
+
+      <!-- Dove e come avvengono le valutazioni -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <div class="bg-surface rounded-2xl border border-borderstone p-5 shadow-soft space-y-1.5">
+          <div class="text-xs font-bold uppercase tracking-wider text-navy">1. Dove si svolge la valutazione</div>
+          <h3 class="text-base font-bold text-navy">Olbia, Online o Analisi Documentale</h3>
+          <p class="text-xs text-muted leading-relaxed">
+            La valutazione preliminare può avvenire in studio a <strong>Olbia</strong>, tramite <strong>colloquio telefonico/video</strong> o tramite <strong>invio digitale di sintesi e documenti</strong> nel portale.
+          </p>
+        </div>
+        <div class="bg-surface rounded-2xl border border-borderstone p-5 shadow-soft space-y-1.5">
+          <div class="text-xs font-bold uppercase tracking-wider text-forest">2. Cosa svolgo direttamente</div>
+          <h3 class="text-base font-bold text-navy">Inquadramento, Stragiudiziale &amp; Pratiche</h3>
+          <p class="text-xs text-muted leading-relaxed">
+            Valutazione iniziale su qualsiasi caso, consulenza stragiudiziale giuridico-amministrativa, contratti, diffide, analisi del rischio/GDPR, supporto Lavoro/HR e pratiche CAF/Patronato AISOP.
+          </p>
+        </div>
+        <div class="bg-surface rounded-2xl border border-borderstone p-5 shadow-soft space-y-1.5">
+          <div class="text-xs font-bold uppercase tracking-wider text-crimson">3. Quando devio ai partner</div>
+          <h3 class="text-base font-bold text-navy">Previa Comunicazione &amp; Consenso</h3>
+          <p class="text-xs text-muted leading-relaxed">
+            Se il caso richiede giudizio civile/penale/amministrativo, cedolini paga o consulenza fiscale avanzata, ti segnalo o devio a <strong>professionisti/studi partner abilitati previa comunicazione</strong>.
+          </p>
+        </div>
+      </div>
+
+      <!-- Categorie di Servizi Dettagliate -->
+      <div class="space-y-4">
+        <h3 class="text-lg font-bold text-navy">Categorie di servizi e perimetro operativo</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+
+          <!-- Categoria 1 -->
+          <div class="bg-surface rounded-2xl border border-borderstone p-5 shadow-soft flex flex-col justify-between space-y-4">
+            <div class="space-y-2.5">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-xs font-bold uppercase tracking-wider text-navy">Categoria 01</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-forest/15 text-forest">Gratuita 1° contatto</span>
+              </div>
+              <h4 class="text-base font-bold text-navy">Prima consulenza / orientamento stragiudiziale</h4>
+              <p class="text-xs text-ink/90 leading-relaxed">
+                <strong>Cosa faccio:</strong> primo ascolto e inquadramento su <em>qualsiasi problematica</em>, verifica di fattibilità, individuazione delle priorità e indicazione del percorso stragiudiziale o della pratica più adatta.
+              </p>
+              <p class="text-xs text-muted leading-relaxed">
+                <strong>Deviazione:</strong> se emerge subito una competenza riservata ad altro professionista, te lo comunico chiaramente prima di procedere.
+              </p>
+            </div>
+            <button type="button" onclick="prefillAndGoToRequest('prima_consulenza')" class="w-full py-2 rounded-xl bg-alabaster hover:bg-gold/15 border border-borderstone text-xs font-semibold text-navy transition cursor-pointer">
+              Seleziona per richiesta
+            </button>
+          </div>
+
+          <!-- Categoria 2 -->
+          <div class="bg-surface rounded-2xl border border-borderstone p-5 shadow-soft flex flex-col justify-between space-y-4">
+            <div class="space-y-2.5">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-xs font-bold uppercase tracking-wider text-navy">Categoria 02</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-navy/10 text-navy">A pagamento</span>
+              </div>
+              <h4 class="text-base font-bold text-navy">Consulenza Giuridico-Amministrativa stragiudiziale</h4>
+              <p class="text-xs text-ink/90 leading-relaxed">
+                <strong>Cosa faccio:</strong> redazione e analisi contratti, diffide e messe in mora, gestione stragiudiziale di reclami/inadempimenti, compliance GDPR e registro trattamenti art. 30, analisi del rischio e due diligence.
+              </p>
+              <p class="text-xs text-crimson/90 leading-relaxed">
+                <strong>Non svolto direttamente:</strong> difesa e rappresentanza in giudizio civile, penale o amministrativo (deviata a legale partner previa comunicazione).
+              </p>
+            </div>
+            <button type="button" onclick="prefillAndGoToRequest('giuridico_amm')" class="w-full py-2 rounded-xl bg-alabaster hover:bg-gold/15 border border-borderstone text-xs font-semibold text-navy transition cursor-pointer">
+              Seleziona per richiesta
+            </button>
+          </div>
+
+          <!-- Categoria 3 -->
+          <div class="bg-surface rounded-2xl border border-borderstone p-5 shadow-soft flex flex-col justify-between space-y-4">
+            <div class="space-y-2.5">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-xs font-bold uppercase tracking-wider text-navy">Categoria 03</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-navy/10 text-navy">A pagamento</span>
+              </div>
+              <h4 class="text-base font-bold text-navy">Lavoro e HR</h4>
+              <p class="text-xs text-ink/90 leading-relaxed">
+                <strong>Cosa faccio:</strong> verifica inquadramento contrattuale e CCNL, supporto a memorie difensive in procedimenti disciplinari, analisi dimissioni/spettanze in sede stragiudiziale, policy e organizzazione risorse umane.
+              </p>
+              <p class="text-xs text-crimson/90 leading-relaxed">
+                <strong>Non svolto direttamente:</strong> calcolo ed elaborazione cedolini paga o cause del lavoro in tribunale (deviati a Consulente del Lavoro o Avvocato partner previa comunicazione).
+              </p>
+            </div>
+            <button type="button" onclick="prefillAndGoToRequest('lavoro_hr')" class="w-full py-2 rounded-xl bg-alabaster hover:bg-gold/15 border border-borderstone text-xs font-semibold text-navy transition cursor-pointer">
+              Seleziona per richiesta
+            </button>
+          </div>
+
+          <!-- Categoria 4 -->
+          <div class="bg-surface rounded-2xl border border-borderstone p-5 shadow-soft flex flex-col justify-between space-y-4">
+            <div class="space-y-2.5">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-xs font-bold uppercase tracking-wider text-teal">Categoria 04</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-teal/15 text-teal">CAF &amp; Patronato AISOP</span>
+              </div>
+              <h4 class="text-base font-bold text-navy">Pratiche CAF &amp; Patronato AISOP</h4>
+              <p class="text-xs text-ink/90 leading-relaxed">
+                <strong>Cosa faccio:</strong> raccolta documentale, verifica preliminare e gestione pratiche ISEE/DSU, Assegno Unico, modelli 730 / Redditi PF, NASpI, pensioni, RED, ICRIC e invalidità civile (con tariffa indicativa o gratuità ove prevista da legge/convenzione).
+              </p>
+              <p class="text-xs text-muted leading-relaxed">
+                <strong>Deviazione:</strong> eventuali ricorsi giudiziari previdenziali o contenziosi tributari complessi vengono segnalati previa comunicazione.
+              </p>
+            </div>
+            <button type="button" onclick="prefillAndGoToRequest('caf_patronato')" class="w-full py-2 rounded-xl bg-alabaster hover:bg-gold/15 border border-borderstone text-xs font-semibold text-navy transition cursor-pointer">
+              Seleziona per richiesta
+            </button>
+          </div>
+
+          <!-- Categoria 5 -->
+          <div class="bg-surface rounded-2xl border border-borderstone p-5 shadow-soft flex flex-col justify-between space-y-4">
+            <div class="space-y-2.5">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-xs font-bold uppercase tracking-wider text-navy">Categoria 05</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-gold/25 text-navy">Rete Partner</span>
+              </div>
+              <h4 class="text-base font-bold text-navy">Segnalazione per studio legale o tributario partner</h4>
+              <p class="text-xs text-ink/90 leading-relaxed">
+                <strong>Come funziona:</strong> dopo la valutazione iniziale, se la problematica richiede contenzioso giudiziale civile, penale o amministrativo o consulenza tributaria/fiscale avanzata, viene attivata la segnalazione verso studi o professionisti partner abilitati, <strong>sempre previa comunicazione e tuo benestare</strong>.
+              </p>
+            </div>
+            <button type="button" onclick="prefillAndGoToRequest('partner_legale_tributario')" class="w-full py-2 rounded-xl bg-alabaster hover:bg-gold/15 border border-borderstone text-xs font-semibold text-navy transition cursor-pointer">
+              Seleziona per richiesta
+            </button>
+          </div>
+
+          <!-- Scheda Sintesi Esclusioni -->
+          <div class="bg-crimson/5 rounded-2xl border border-crimson/25 p-5 shadow-soft flex flex-col justify-between space-y-4">
+            <div class="space-y-2.5">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-xs font-bold uppercase tracking-wider text-crimson">Perimetro Escluso</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-crimson/15 text-crimson">Trasparenza</span>
+              </div>
+              <h4 class="text-base font-bold text-navy">Attività non svolte direttamente dallo studio</h4>
+              <ul class="text-xs text-ink/90 space-y-1.5 list-disc pl-4 leading-relaxed">
+                <li><strong>Rappresentanza o difesa diretta in giudizio</strong> e atti processuali riservati all'Avvocato.</li>
+                <li><strong>Calcolo ed elaborazione cedolini paga</strong> / consulenza del lavoro riservata.</li>
+                <li><strong>Contabilità societaria e consulenza tributaria/fiscale avanzata</strong> oltre l'inquadramento e la segnalazione al partner.</li>
+              </ul>
+            </div>
+            <div class="text-[11px] font-semibold text-navy pt-1 border-t border-crimson/15">
+              La valutazione iniziale resta sempre possibile per orientarti correttamente.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Listino Prezzi Completo -->
+      <div class="bg-surface rounded-2xl border border-borderstone p-6 sm:p-7 shadow-soft space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-borderstone pb-3">
+          <div>
+            <h3 class="text-lg sm:text-xl font-bold text-navy">Listino Prezzi e Tariffe dello Studio</h3>
+            <p class="text-xs sm:text-sm text-muted">
+              Importi indicativi o di riferimento; per attività complesse o multi-step il Dott. Emiliano Palumbo predispone un preventivo dedicato nella scheda pratica.
+            </p>
+          </div>
+          <span class="text-xs font-semibold px-3 py-1 rounded-full bg-alabaster border border-borderstone text-navy">
+            IVA / oneri come da preventivo
+          </span>
+        </div>
+
+        <div id="full-price-list-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- VISTA 3: STATO PRATICA & PAGAMENTI (VISTA CLIENTE)                  -->
+    <!-- =================================================================== -->
+    <section id="view-stato" class="hidden space-y-6">
+      <div class="bg-surface rounded-2xl border border-borderstone p-5 sm:p-7 shadow-soft space-y-5">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-borderstone pb-4">
+          <div>
+            <h2 class="text-xl sm:text-2xl font-bold text-navy">Stato Pratica, Preventivi &amp; Pagamenti</h2>
+            <p class="text-xs sm:text-sm text-muted mt-1">
+              Cerca la tua pratica tramite <strong>Codice Pratica</strong> (es. <span class="font-mono">PLC-2026-001</span>) o tramite <strong>Email</strong> per consultare risposte, preventivi ed effettuare il pagamento.
+            </p>
+          </div>
+          <form onsubmit="handleClientSearch(event)" class="flex flex-col sm:flex-row gap-2 w-full md:w-auto">
+            <input
+              id="client-search-input"
+              type="text"
+              placeholder="Codice pratica o email..."
+              class="rounded-xl border border-borderstone bg-alabaster/70 px-3.5 py-2 text-sm text-ink focus:bg-surface focus:border-navy focus:outline-none min-w-[230px]"
+            />
+            <button
+              type="submit"
+              class="px-4 py-2 rounded-xl bg-navy hover:bg-navylight text-white text-sm font-semibold transition cursor-pointer shrink-0"
+            >
+              Cerca Pratica
+            </button>
+          </form>
+        </div>
+
+        <!-- Elenco pratiche trovate per la ricerca -->
+        <div id="client-tickets-list" class="space-y-4"></div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- VISTA 4: AREA CONSULENTE RISERVATA                                  -->
+    <!-- =================================================================== -->
+    <section id="view-consulente" class="hidden space-y-6">
+
+      <!-- Gate di Accesso con PIN + Interruttore Accesso Rapido senza PIN -->
+      <div id="consultant-auth-gate" class="max-w-lg mx-auto bg-surface rounded-2xl border border-borderstone p-6 sm:p-8 shadow-elevated space-y-5">
+        <div class="space-y-1.5 text-center">
+          <span class="inline-block px-3 py-1 rounded-full text-xs font-bold bg-navy/10 text-navy">Area Riservata Consulente</span>
+          <h2 class="text-2xl font-bold text-navy">Dott. Emiliano Palumbo</h2>
+          <p class="text-xs sm:text-sm text-muted">
+            Inserisci il PIN riservato per gestire pratiche, preventivi, pagamenti e listino tariffe (PIN predefinito: <strong class="font-mono text-navy">1234</strong>).
+          </p>
+        </div>
+
+        <form onsubmit="handleConsultantPinLogin(event)" class="space-y-4">
+          <div>
+            <label for="consultant-pin-input" class="block text-xs font-semibold uppercase tracking-wider text-navy mb-1.5">
+              PIN di accesso
+            </label>
+            <input
+              id="consultant-pin-input"
+              type="password"
+              inputmode="numeric"
+              placeholder="Inserisci PIN (es. 1234)"
+              class="w-full rounded-xl border border-borderstone bg-alabaster/70 px-4 py-2.5 text-sm text-ink focus:bg-surface focus:border-navy focus:outline-none"
+            />
+          </div>
+          <button
+            type="submit"
+            class="w-full py-2.5 rounded-xl bg-navy hover:bg-navylight text-white font-semibold text-sm shadow-soft transition cursor-pointer"
+          >
+            Accedi alla Dashboard
+          </button>
+        </form>
+
+        <div class="pt-3 border-t border-borderstone flex items-center justify-between gap-3">
+          <div>
+            <div class="text-xs font-semibold text-navy">Accesso rapido senza PIN</div>
+            <div class="text-[11px] text-muted">Utile per test immediati o postazione già presidiata</div>
+          </div>
+          <label class="inline-flex items-center cursor-pointer">
+            <input
+              id="quick-access-toggle"
+              type="checkbox"
+              onchange="toggleQuickAccess(this.checked)"
+              class="sr-only peer"
+            />
+            <div class="w-11 h-6 bg-slate-200 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-forest relative"></div>
+          </label>
+        </div>
+      </div>
+
+      <!-- Dashboard Operativa Consulente -->
+      <div id="consultant-dashboard" class="hidden space-y-6">
+
+        <!-- Barra superiore azioni backup & sessione -->
+        <div class="bg-surface rounded-2xl border border-borderstone p-4 sm:p-5 shadow-soft flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+          <div class="flex flex-wrap items-center gap-3">
+            <div>
+              <h2 class="text-lg sm:text-xl font-bold text-navy">Dashboard Consulente — Gestione Pratiche, Preventivi &amp; Pagamenti</h2>
+              <p class="text-xs text-muted">Tutti i dati sono salvati in locale nel browser (<span class="font-mono">localStorage</span>).</p>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-2 no-print">
+            <label class="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl bg-alabaster border border-borderstone text-xs font-medium text-navy cursor-pointer">
+              <input
+                id="dashboard-quick-access-toggle"
+                type="checkbox"
+                onchange="toggleQuickAccess(this.checked)"
+                class="rounded border-borderstone text-forest"
+              />
+              <span>Accesso rapido senza PIN</span>
+            </label>
+            <button
+              type="button"
+              onclick="exportDataJson()"
+              class="px-3 py-1.5 rounded-xl bg-alabaster hover:bg-gold/15 border border-borderstone text-xs font-semibold text-navy transition cursor-pointer"
+            >
+              Esporta JSON
+            </button>
+            <label class="px-3 py-1.5 rounded-xl bg-alabaster hover:bg-gold/15 border border-borderstone text-xs font-semibold text-navy transition cursor-pointer">
+              <span>Importa JSON</span>
+              <input type="file" accept=".json,application/json" onchange="importDataJson(event)" class="hidden" />
+            </label>
+            <button
+              type="button"
+              onclick="resetSampleData()"
+              class="px-3 py-1.5 rounded-xl bg-alabaster hover:bg-amberpay/10 border border-borderstone text-xs font-semibold text-amberpay transition cursor-pointer"
+            >
+              Ripristina dati di esempio
+            </button>
+            <button
+              type="button"
+              onclick="lockConsultantSession()"
+              class="px-3 py-1.5 rounded-xl bg-navy hover:bg-navylight text-white text-xs font-semibold transition cursor-pointer"
+            >
+              Blocca / Esci
+            </button>
+          </div>
+        </div>
+
+        <!-- KPI Riepilogativi -->
+        <div id="consultant-kpis" class="grid grid-cols-2 lg:grid-cols-4 gap-4"></div>
+
+        <!-- Filtri Pratiche -->
+        <div class="bg-surface rounded-2xl border border-borderstone p-4 sm:p-5 shadow-soft grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+          <div>
+            <label for="filter-status" class="block text-[11px] font-bold uppercase tracking-wider text-muted mb-1">Stato pratica</label>
+            <select id="filter-status" onchange="renderConsultantArea()" class="w-full rounded-xl border border-borderstone bg-alabaster/70 px-3 py-2 text-xs sm:text-sm text-ink font-medium">
+              <option value="Tutte">Tutte</option>
+              <option value="Nuova">Nuova</option>
+              <option value="In lavorazione">In lavorazione</option>
+              <option value="In attesa pagamento">In attesa pagamento</option>
+              <option value="Risposta inviata">Risposta inviata</option>
+              <option value="Chiusa">Chiusa</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="filter-category" class="block text-[11px] font-bold uppercase tracking-wider text-muted mb-1">Categoria</label>
+            <select id="filter-category" onchange="renderConsultantArea()" class="w-full rounded-xl border border-borderstone bg-alabaster/70 px-3 py-2 text-xs sm:text-sm text-ink font-medium">
+              <option value="Tutte">Tutte le categorie</option>
+              <option value="prima_consulenza">Prima consulenza / orientamento</option>
+              <option value="giuridico_amm">Giuridico-Amministrativa stragiudiziale</option>
+              <option value="lavoro_hr">Lavoro e HR</option>
+              <option value="caf_patronato">CAF &amp; Patronato AISOP</option>
+              <option value="partner_legale_tributario">Segnalazione studio partner</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="filter-payment" class="block text-[11px] font-bold uppercase tracking-wider text-muted mb-1">Stato pagamento</label>
+            <select id="filter-payment" onchange="renderConsultantArea()" class="w-full rounded-xl border border-borderstone bg-alabaster/70 px-3 py-2 text-xs sm:text-sm text-ink font-medium">
+              <option value="Tutti">Tutti</option>
+              <option value="Gratuito">Gratuito</option>
+              <option value="In attesa di pagamento">In attesa di pagamento</option>
+              <option value="Pagato">Pagato</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="filter-search" class="block text-[11px] font-bold uppercase tracking-wider text-muted mb-1">Ricerca rapida</label>
+            <input
+              id="filter-search"
+              type="text"
+              oninput="renderConsultantArea()"
+              placeholder="Codice, nome, email, azienda..."
+              class="w-full rounded-xl border border-borderstone bg-alabaster/70 px-3 py-2 text-xs sm:text-sm text-ink"
+            />
+          </div>
+        </div>
+
+        <!-- Griglia Principale: Elenco Pratiche + Scheda Dettaglio / Preventivo / Risposta -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+          <div class="lg:col-span-5 bg-surface rounded-2xl border border-borderstone p-4 sm:p-5 shadow-soft space-y-3">
+            <div class="flex items-center justify-between border-b border-borderstone pb-2.5">
+              <h3 class="text-sm font-bold uppercase tracking-wider text-navy">Richieste in arrivo</h3>
+              <span id="filtered-tickets-count" class="text-xs font-semibold text-muted">0 pratiche</span>
+            </div>
+            <div id="consultant-tickets-list" class="space-y-2.5 max-h-[760px] overflow-y-auto pr-1"></div>
+          </div>
+
+          <div id="consultant-ticket-detail" class="lg:col-span-7 bg-surface rounded-2xl border border-borderstone p-5 sm:p-6 shadow-soft min-h-[420px]">
+            <p class="text-sm text-muted">Seleziona una pratica dall'elenco per visualizzare i dettagli, predisporre un preventivo, gestire i pagamenti e inviare una risposta.</p>
+          </div>
+        </div>
+
+        <!-- Sezione Gestione Completa Listino Prezzi & Tariffe dello Studio -->
+        <div class="bg-surface rounded-2xl border border-borderstone p-5 sm:p-7 shadow-soft space-y-5">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-borderstone pb-3">
+            <div>
+              <h3 class="text-lg sm:text-xl font-bold text-navy">Gestione Listino Prezzi &amp; Tariffe dello Studio</h3>
+              <p class="text-xs sm:text-sm text-muted">
+                Modifica le tariffe esistenti o aggiungi nuove voci di listino: le modifiche vengono salvate subito e sono disponibili sia nel listino pubblico che nella composizione dei preventivi.
+              </p>
+            </div>
+          </div>
+
+          <!-- Form per aggiungere una nuova voce di listino -->
+          <form onsubmit="handleAddRateItem(event)" class="rounded-2xl bg-alabaster border border-borderstone p-4 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-3 items-end">
+            <div class="lg:col-span-4">
+              <label for="new-rate-title" class="block text-[11px] font-bold uppercase tracking-wider text-navy mb-1">Nome voce / prestazione</label>
+              <input
+                id="new-rate-title"
+                type="text"
+                required
+                placeholder="Es. Redazione accordo transattivo stragiudiziale"
+                class="w-full rounded-xl border border-borderstone bg-surface px-3 py-2 text-xs sm:text-sm text-ink"
+              />
+            </div>
+            <div class="lg:col-span-3">
+              <label for="new-rate-category" class="block text-[11px] font-bold uppercase tracking-wider text-navy mb-1">Categoria</label>
+              <select id="new-rate-category" class="w-full rounded-xl border border-borderstone bg-surface px-3 py-2 text-xs sm:text-sm text-ink">
+                <option value="prima_consulenza">Prima consulenza / orientamento</option>
+                <option value="giuridico_amm" selected>Giuridico-Amministrativa stragiudiziale</option>
+                <option value="lavoro_hr">Lavoro e HR</option>
+                <option value="caf_patronato">CAF &amp; Patronato AISOP</option>
+                <option value="partner_legale_tributario">Segnalazione studio partner</option>
+              </select>
+            </div>
+            <div class="lg:col-span-2">
+              <label for="new-rate-amount" class="block text-[11px] font-bold uppercase tracking-wider text-navy mb-1">Importo (€)</label>
+              <input
+                id="new-rate-amount"
+                type="number"
+                min="0"
+                step="5"
+                required
+                value="90"
+                class="w-full rounded-xl border border-borderstone bg-surface px-3 py-2 text-xs sm:text-sm font-bold text-navy"
+              />
+            </div>
+            <div class="lg:col-span-3 flex gap-2">
+              <div class="flex-1">
+                <label for="new-rate-note" class="block text-[11px] font-bold uppercase tracking-wider text-navy mb-1">Nota sintetica</label>
+                <input
+                  id="new-rate-note"
+                  type="text"
+                  placeholder="Es. Include revisione bozza"
+                  class="w-full rounded-xl border border-borderstone bg-surface px-3 py-2 text-xs sm:text-sm text-ink"
+                />
+              </div>
+              <button
+                type="submit"
+                class="px-4 py-2 rounded-xl bg-navy hover:bg-navylight text-white text-xs font-semibold transition cursor-pointer shrink-0"
+              >
+                + Aggiungi
+              </button>
+            </div>
+          </form>
+
+          <!-- Tabella/Griglia tariffe modificabili -->
+          <div id="consultant-rates-editor" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- FOOTER ISTITUZIONALE                                                  -->
+  <!-- ===================================================================== -->
+  <footer class="bg-surface border-t border-borderstone py-6 mt-12 no-print">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-muted">
+      <div>
+        <strong class="text-navy">Palumbo Legal &amp; Business Consulting</strong> — Dott. Emiliano Palumbo · Olbia (SS) · Attività stragiudiziale e consulenza ai sensi della L. 4/2013 &amp; pratiche CAF/Patronato AISOP.
+      </div>
+      <div>
+        Le valutazioni iniziali sono aperte a ogni problematica; le attività riservate o giudiziali sono segnalate/deviate a professionisti partner previa comunicazione.
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- MODALE CHECKOUT PAGAMENTO DIRETTO & RICEVUTA STAMPABILE             -->
+  <!-- ===================================================================== -->
+  <div id="payment-modal" class="fixed inset-0 z-50 hidden bg-navy/60 backdrop-blur-xs flex items-center justify-center p-4 no-print">
+    <div class="bg-surface rounded-2xl border border-borderstone max-w-md w-full p-6 shadow-elevated space-y-5">
+      <div class="flex items-start justify-between gap-3 border-b border-borderstone pb-3">
+        <div>
+          <span class="text-[11px] font-bold uppercase tracking-wider text-amberpay">Pagamento diretto pratica</span>
+          <h3 id="payment-modal-title" class="text-lg font-bold text-navy">Completa il pagamento</h3>
+        </div>
+        <button type="button" onclick="closePaymentModal()" class="text-muted hover:text-navy text-lg font-bold leading-none cursor-pointer">✕</button>
+      </div>
+
+      <div id="payment-modal-body" class="space-y-4 text-sm">
+        <div class="rounded-xl bg-alabaster p-3.5 border border-borderstone flex items-center justify-between">
+          <div>
+            <div id="pay-modal-code" class="font-mono text-xs font-bold text-navy"></div>
+            <div id="pay-modal-desc" class="text-xs text-muted"></div>
+          </div>
+          <div id="pay-modal-amount" class="text-xl font-bold text-navy"></div>
+        </div>
+
+        <div>
+          <label for="pay-method-select" class="block text-xs font-semibold uppercase tracking-wider text-navy mb-1.5">
+            Modalità di pagamento
+          </label>
+          <select id="pay-method-select" onchange="togglePaymentMethodFields()" class="w-full rounded-xl border border-borderstone bg-alabaster/60 px-3 py-2 text-sm text-ink font-medium">
+            <option value="Carta di credito / debito (Stripe / Checkout)">Carta di credito / debito (Checkout digitale)</option>
+            <option value="Bonifico bancario / Link diretto">Bonifico bancario / Link di pagamento diretto</option>
+          </select>
+        </div>
+
+        <div id="pay-card-fields" class="space-y-3">
+          <div>
+            <label for="pay-card-holder" class="block text-xs font-medium text-muted mb-1">Intestatario carta</label>
+            <input id="pay-card-holder" type="text" placeholder="Nome e Cognome" class="w-full rounded-xl border border-borderstone bg-surface px-3 py-2 text-sm text-ink" />
+          </div>
+          <div class="grid grid-cols-2 gap-3">
+            <div>
+              <label for="pay-card-number" class="block text-xs font-medium text-muted mb-1">Numero carta (simulazione)</label>
+              <input id="pay-card-number" type="text" placeholder="4242 •••• •••• 4242" class="w-full rounded-xl border border-borderstone bg-surface px-3 py-2 text-sm text-ink" />
+            </div>
+            <div>
+              <label for="pay-card-exp" class="block text-xs font-medium text-muted mb-1">Scadenza / CVC</label>
+              <input id="pay-card-exp" type="text" placeholder="12/28 · 123" class="w-full rounded-xl border border-borderstone bg-surface px-3 py-2 text-sm text-ink" />
+            </div>
+          </div>
+        </div>
+
+        <div id="pay-transfer-fields" class="hidden rounded-xl bg-alabaster p-3.5 border border-borderstone text-xs text-ink/90 space-y-1">
+          <div class="font-bold text-navy">Coordinate / Link di pagamento diretto</div>
+          <div>Beneficiario: <strong>Palumbo Legal &amp; Business Consulting — Dott. Emiliano Palumbo</strong></div>
+          <div>Causale indicata: pratica visualizzata a schermo · Conferma immediata all'invio.</div>
+        </div>
+
+        <div class="flex items-center justify-end gap-2 pt-2">
+          <button type="button" onclick="closePaymentModal()" class="px-4 py-2 rounded-xl border border-borderstone text-xs font-semibold text-muted hover:text-navy cursor-pointer">
+            Annulla
+          </button>
+          <button type="button" onclick="confirmDirectPayment()" class="px-5 py-2 rounded-xl bg-forest hover:bg-emerald-800 text-white text-xs font-semibold shadow-soft cursor-pointer">
+            Conferma Pagamento
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- LOGICA APPLICATIVA (STATE, LISTINO, PREVENTIVI, PAGAMENTI, DASHBOARD) -->
+  <!-- ===================================================================== -->
+  <script>
+    // Chiavi localStorage dedicate
+    const STORAGE_KEYS = {
+      TICKETS: 'plbc_tickets_v2',
+      RATES: 'plbc_rates_v2',
+      SETTINGS: 'plbc_settings_v2'
+    };
+
+    const CATEGORY_LABELS = {
+      prima_consulenza: 'Prima consulenza / orientamento stragiudiziale',
+      giuridico_amm: 'Consulenza Giuridico-Amministrativa stragiudiziale',
+      lavoro_hr: 'Lavoro e HR',
+      caf_patronato: 'CAF & Patronato AISOP',
+      partner_legale_tributario: 'Segnalazione studio legale o tributario partner'
+    };
+
+    const DEFAULT_RATES = [
+      {
+        id: 'rate_prima_0',
+        title: 'Prima consulenza / orientamento conoscitivo',
+        category: 'prima_consulenza',
+        amount: 0,
+        note: 'Gratuita (€0) per primo orientamento su qualsiasi problematica (nuovo utente/email).'
+      },
+      {
+        id: 'rate_isee_15',
+        title: 'ISEE / DSU / Assegno Unico (CAF & Patronato AISOP)',
+        category: 'caf_patronato',
+        amount: 15,
+        note: 'Tariffa indicativa pratica; gratuita ove applicabile per legge o convenzione.'
+      },
+      {
+        id: 'rate_730_50',
+        title: 'Modello 730 / Redditi PF (CAF & Patronato AISOP)',
+        category: 'caf_patronato',
+        amount: 50,
+        note: 'Tariffa indicativa elaborazione/trasmissione; gratuita ove applicabile.'
+      },
+      {
+        id: 'rate_patronato_0',
+        title: 'NASpI / Pensioni / RED / ICRIC / Invalidità civile',
+        category: 'caf_patronato',
+        amount: 0,
+        note: 'Pratica Patronato/CAF — gratuita per legge/convenzione o come da preventivo.'
+      },
+      {
+        id: 'rate_oraria_60',
+        title: 'Consulenza stragiudiziale / Lavoro & HR (60 min)',
+        category: 'lavoro_hr',
+        amount: 60,
+        note: 'Verifica inquadramento CCNL, memorie disciplinari, dimissioni/spettanze o orientamento.'
+      },
+      {
+        id: 'rate_atto_100',
+        title: 'Contratto / Diffida / Messa in mora stragiudiziale',
+        category: 'giuridico_amm',
+        amount: 100,
+        note: 'Redazione o analisi stragiudiziale di contratti, diffide o messe in mora.'
+      },
+      {
+        id: 'rate_gdpr_150',
+        title: 'Audit GDPR / Registro art. 30 / Analisi del rischio',
+        category: 'giuridico_amm',
+        amount: 150,
+        note: 'Compliance privacy, registro trattamenti art. 30, analisi del rischio o due diligence.'
+      },
+      {
+        id: 'rate_partner_0',
+        title: 'Segnalazione / deviazione a studio legale o tributario partner',
+        category: 'partner_legale_tributario',
+        amount: 0,
+        note: 'Attivata previa comunicazione e consenso per contenzioso giudiziale, cedolini o fiscale avanzato.'
+      }
+    ];
+
+    const DEFAULT_SETTINGS = {
+      pin: '1234',
+      quickAccess: false
+    };
+
+    function buildSampleTickets() {
+      const now = Date.now();
+      const day = 86400000;
+      return [
+        {
+          id: 'tkt_101',
+          code: 'PLC-2026-001',
+          createdAt: new Date(now - 3 * day).toISOString(),
+          name: 'Giulia Serra',
+          email: 'giulia.serra@example.it',
+          phone: '+39 347 1122334',
+          company: 'Privato',
+          consultMode: 'auto_first',
+          isFirstFree: true,
+          category: 'prima_consulenza',
+          cafSubservice: '',
+          urgency: 'Media',
+          description: 'Richiedo un primo orientamento stragiudiziale su una clausola di rinnovo tacito e recesso in un contratto di fornitura servizi.',
+          docNotes: 'Estratto clausola art. 8: preavviso 90 giorni tramite PEC o raccomandata.',
+          attachments: ['contratto_fornitura_estratto.pdf'],
+          status: 'Risposta inviata',
+          paymentStatus: 'Gratuito',
+          amount: 0,
+          quoteItems: [],
+          quoteNote: '',
+          paymentMethod: '',
+          paidAt: '',
+          messages: [
+            {
+              sender: 'consultant',
+              author: 'Dott. Emiliano Palumbo',
+              time: formatDateTime(new Date(now - 2 * day).toISOString()),
+              text: 'Prima consulenza conoscitiva svolta in forma gratuita (€0). La clausola prevede recesso con preavviso di 90 giorni: per una disamina completa o la redazione di formale diffida/disdetta stragiudiziale è disponibile il servizio dedicato.'
+            }
+          ]
+        },
+        {
+          id: 'tkt_102',
+          code: 'PLC-2026-002',
+          createdAt: new Date(now - 1 * day).toISOString(),
+          name: 'Giulia Serra',
+          email: 'giulia.serra@example.it',
+          phone: '+39 347 1122334',
+          company: 'Privato',
+          consultMode: 'subsequent_paid',
+          isFirstFree: false,
+          category: 'giuridico_amm',
+          cafSubservice: '',
+          urgency: 'Alta',
+          description: 'Seconda richiesta: necessito della redazione di una diffida e messa in mora stragiudiziale per ritardo nella consegna di beni.',
+          docNotes: 'Ordine n. 44/2026 e solleciti email allegati.',
+          attachments: ['ordine_44_2026.pdf', 'solleciti_mail.txt'],
+          status: 'In attesa pagamento',
+          paymentStatus: 'In attesa di pagamento',
+          amount: 100,
+          quoteItems: [
+            { id: 'qi_1', description: 'Redazione diffida e messa in mora stragiudiziale', amount: 100 }
+          ],
+          quoteNote: 'Include verifica termini e invio bozza per approvazione prima della spedizione.',
+          paymentMethod: '',
+          paidAt: '',
+          messages: [
+            {
+              sender: 'consultant',
+              author: 'Dott. Emiliano Palumbo',
+              time: formatDateTime(new Date(now - 12 * 3600000).toISOString()),
+              text: 'Trattandosi di prestazione successiva alla prima consulenza gratuita, ho predisposto il preventivo di €100 per la diffida/messa in mora stragiudiziale.'
+            }
+          ]
+        },
+        {
+          id: 'tkt_103',
+          code: 'PLC-2026-003',
+          createdAt: new Date(now - 5 * 3600000).toISOString(),
+          name: 'Antonio Mureddu',
+          email: 'a.mureddu@galluraturismo.it',
+          phone: '+39 338 9988776',
+          company: 'Gallura Turismo S.r.l.',
+          consultMode: 'auto_first',
+          isFirstFree: true,
+          category: 'lavoro_hr',
+          cafSubservice: '',
+          urgency: 'Alta',
+          description: 'Verifica inquadramento CCNL e impostazione preliminare di contestazione/memoria disciplinare per un dipendente amministrativo.',
+          docNotes: 'Lettera di incarico e riepilogo mansioni svolte negli ultimi 18 mesi.',
+          attachments: ['lettera_incarico.pdf'],
+          status: 'Nuova',
+          paymentStatus: 'Gratuito',
+          amount: 0,
+          quoteItems: [],
+          quoteNote: '',
+          paymentMethod: '',
+          paidAt: '',
+          messages: []
+        }
+      ];
+    }
+
+    // Stato applicativo in memoria
+    const appState = {
+      tickets: [],
+      rates: [],
+      settings: { ...DEFAULT_SETTINGS },
+      consultantAuthenticated: false,
+      selectedConsultantTicketId: null,
+      lastCreatedTicketId: null,
+      clientSearchTerm: '',
+      paymentModalTicketId: null
+    };
+
+    // =====================================================================
+    // INIZIALIZZAZIONE & PERSISTENZA LOCALSTORAGE
+    // =====================================================================
+    function initApp() {
+      try {
+        const savedTickets = localStorage.getItem(STORAGE_KEYS.TICKETS);
+        const savedRates = localStorage.getItem(STORAGE_KEYS.RATES);
+        const savedSettings = localStorage.getItem(STORAGE_KEYS.SETTINGS);
+
+        appState.tickets = savedTickets ? JSON.parse(savedTickets) : buildSampleTickets();
+        appState.rates = savedRates ? JSON.parse(savedRates) : JSON.parse(JSON.stringify(DEFAULT_RATES));
+        appState.settings = savedSettings ? { ...DEFAULT_SETTINGS, ...JSON.parse(savedSettings) } : { ...DEFAULT_SETTINGS };
+
+        if (!savedTickets) saveTickets();
+        if (!savedRates) saveRates();
+        if (!savedSettings) saveSettings();
+
+        if (appState.settings.quickAccess) {
+          appState.consultantAuthenticated = true;
+        }
+        if (appState.tickets.length > 0) {
+          appState.selectedConsultantTicketId = appState.tickets[0].id;
+        }
+      } catch (err) {
+        console.error('Errore inizializzazione stato:', err);
+        appState.tickets = buildSampleTickets();
+        appState.rates = JSON.parse(JSON.stringify(DEFAULT_RATES));
+        appState.settings = { ...DEFAULT_SETTINGS };
+        showToast('Avviso: utilizzo dati iniziali in memoria.', 'error');
+      }
+
+      syncQuickAccessToggles();
+      evaluateClientEligibility();
+      renderPublicRates();
+      renderFullPriceList();
+      renderClientTicketsList();
+      renderConsultantArea();
+      updateConsultantBadge();
+    }
+
+    function saveTickets() {
+      localStorage.setItem(STORAGE_KEYS.TICKETS, JSON.stringify(appState.tickets));
+      updateConsultantBadge();
+    }
+
+    function saveRates() {
+      localStorage.setItem(STORAGE_KEYS.RATES, JSON.stringify(appState.rates));
+      renderPublicRates();
+      renderFullPriceList();
+      renderConsultantRatesEditor();
+      evaluateClientEligibility();
+    }
+
+    function saveSettings() {
+      localStorage.setItem(STORAGE_KEYS.SETTINGS, JSON.stringify(appState.settings));
+    }
+
+    // =====================================================================
+    // NAVIGAZIONE TRA LE 4 VISTE
+    // =====================================================================
+    function switchView(viewName) {
+      const views = ['nuova', 'servizi', 'stato', 'consulente'];
+      views.forEach((v) => {
+        const el = document.getElementById(`view-${v}`);
+        const navBtn = document.getElementById(`nav-${v}`);
+        if (el) el.classList.toggle('hidden', v !== viewName);
+        if (navBtn) {
+          navBtn.classList.toggle('tab-active', v === viewName);
+          navBtn.classList.toggle('tab-inactive', v !== viewName);
+        }
+      });
+
+      if (viewName === 'servizi') {
+        renderFullPriceList();
+      } else if (viewName === 'stato') {
+        renderClientTicketsList();
+      } else if (viewName === 'consulente') {
+        renderConsultantArea();
+      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // =====================================================================
+    // LOGICA PRIMA CONSULENZA GRATUITA vs SUCCESSIVE / A PAGAMENTO
+    // =====================================================================
+    function getPreviousTicketsByEmail(email) {
+      const clean = (email || '').trim().toLowerCase();
+      if (!clean) return [];
+      return appState.tickets.filter((t) => (t.email || '').trim().toLowerCase() === clean);
+    }
+
+    function getCategoryBaseAmount(category, cafSubservice) {
+      if (category === 'prima_consulenza') return 0;
+      if (category === 'partner_legale_tributario') return 0;
+      if (category === 'caf_patronato') {
+        if (cafSubservice && cafSubservice.includes('730')) {
+          const r730 = appState.rates.find((r) => r.id === 'rate_730_50');
+          return r730 ? Number(r730.amount) : 50;
+        }
+        if (cafSubservice && cafSubservice.includes('ISEE')) {
+          const risee = appState.rates.find((r) => r.id === 'rate_isee_15');
+          return risee ? Number(risee.amount) : 15;
+        }
+        return 0;
+      }
+      if (category === 'lavoro_hr') {
+        const rHr = appState.rates.find((r) => r.id === 'rate_oraria_60');
+        return rHr ? Number(rHr.amount) : 60;
+      }
+      if (category === 'giuridico_amm') {
+        const rAtto = appState.rates.find((r) => r.id === 'rate_atto_100');
+        return rAtto ? Number(rAtto.amount) : 100;
+      }
+      return 0;
+    }
+
+    function handleCategoryChange() {
+      const cat = document.getElementById('req-category').value;
+      const cafWrapper = document.getElementById('caf-subservice-wrapper');
+      cafWrapper.classList.toggle('hidden', cat !== 'caf_patronato');
+
+      const modeSelect = document.getElementById('req-consult-mode');
+      if (cat !== 'prima_consulenza' && cat !== 'caf_patronato' && cat !== 'partner_legale_tributario') {
+        const email = document.getElementById('req-email').value;
+        const prev = getPreviousTicketsByEmail(email);
+        if (prev.length > 0) {
+          modeSelect.value = 'subsequent_paid';
+        }
+      }
+      evaluateClientEligibility();
+    }
+
+    function handleConsultModeChange() {
+      evaluateClientEligibility();
+    }
+
+    function evaluateClientEligibility() {
+      const emailInput = document.getElementById('req-email');
+      const modeSelect = document.getElementById('req-consult-mode');
+      const catSelect = document.getElementById('req-category');
+      const cafSelect = document.getElementById('req-caf-subservice');
+
+      const email = emailInput ? emailInput.value.trim().toLowerCase() : '';
+      const prevTickets = getPreviousTicketsByEmail(email);
+      const prevCount = prevTickets.length;
+      const category = catSelect ? catSelect.value : 'prima_consulenza';
+      const cafSub = cafSelect ? cafSelect.value : '';
+      const mode = modeSelect ? modeSelect.value : 'auto_first';
+
+      // Allinea automaticamente il selettore se l'utente non ha forzato manualmente "subsequent_paid"
+      if (modeSelect) {
+        if (prevCount === 0 && mode === 'subsequent_paid' && !modeSelect.dataset.manualOverride) {
+          modeSelect.value = 'auto_first';
+        } else if (prevCount > 0 && !modeSelect.dataset.manualOverride) {
+          modeSelect.value = 'subsequent_paid';
+        }
+      }
+
+      const activeMode = modeSelect ? modeSelect.value : 'auto_first';
+      const isFirstFree = prevCount === 0 && activeMode === 'auto_first' && category === 'prima_consulenza';
+
+      let estimatedAmount = 0;
+      if (isFirstFree) {
+        estimatedAmount = 0;
+      } else if (category === 'prima_consulenza' && prevCount === 0 && activeMode === 'auto_first') {
+        estimatedAmount = 0;
+      } else {
+        estimatedAmount = getCategoryBaseAmount(category, cafSub);
+      }
+
+      const banner = document.getElementById('first-consult-banner');
+      const badge = document.getElementById('first-consult-badge');
+      const counterText = document.getElementById('first-consult-counter-text');
+      const desc = document.getElementById('first-consult-desc');
+      const amountVal = document.getElementById('estimated-amount-value');
+
+      if (!email) {
+        counterText.textContent = 'Nessuna email inserita · Contatore storico: 0 richieste';
+      } else {
+        counterText.textContent = `Email verificata · Richieste precedenti registrate: ${prevCount}`;
+      }
+
+      if (prevCount === 0 && activeMode === 'auto_first') {
+        banner.className = 'rounded-2xl border p-4 transition-all duration-200 bg-forest/5 border-forest/30';
+        badge.className = 'inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-bold bg-forest text-white';
+        badge.textContent = category === 'prima_consulenza' ? 'Prima consulenza gratuita (€0)' : 'Primo contatto · Verifica tariffa';
+        desc.innerHTML = 'Per questa email non risultano richieste precedenti: la <strong>prima consulenza / orientamento conoscitivo è gratuita (€0)</strong>. Le consulenze o prestazioni successive saranno a pagamento.';
+        amountVal.className = 'text-lg font-bold text-forest';
+        amountVal.textContent = formatEuro(estimatedAmount);
+      } else {
+        banner.className = 'rounded-2xl border p-4 transition-all duration-200 bg-amberpay/5 border-amberpay/35';
+        badge.className = 'inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-bold bg-amberpay text-white';
+        badge.textContent = prevCount > 0 ? `Consulenza successiva (${prevCount} precedenti) · A pagamento` : 'Prestazione / pratica a pagamento';
+        desc.innerHTML = prevCount > 0
+          ? `Risultano già <strong>${prevCount}</strong> richieste collegate a questa email: la richiesta rientra tra le prestazioni successive/a pagamento (salvo gratuità di legge/convenzione ove applicabile) con pagamento diretto o preventivo nella pratica.`
+          : 'Hai selezionato una consulenza o prestazione successiva/specifica: l\'importo indicato è orientativo e può essere confermato o preventivato dal consulente.';
+        amountVal.className = 'text-lg font-bold text-navy';
+        amountVal.textContent = formatEuro(estimatedAmount);
+      }
+
+      return { prevCount, isFirstFree, estimatedAmount };
+    }
+
+    document.getElementById('req-consult-mode').addEventListener('change', function () {
+      this.dataset.manualOverride = 'true';
+    });
+
+    // =====================================================================
+    // CREAZIONE NUOVA PRATICA
+    // =====================================================================
+    function handleCreateTicket(event) {
+      event.preventDefault();
+      try {
+        const name = document.getElementById('req-name').value.trim();
+        const email = document.getElementById('req-email').value.trim().toLowerCase();
+        const phone = document.getElementById('req-phone').value.trim();
+        const company = document.getElementById('req-company').value.trim() || 'Privato';
+        const consultMode = document.getElementById('req-consult-mode').value;
+        const category = document.getElementById('req-category').value;
+        const cafSubservice = category === 'caf_patronato' ? document.getElementById('req-caf-subservice').value : '';
+        const urgency = document.getElementById('req-urgency').value;
+        const description = document.getElementById('req-description').value.trim();
+        const docNotes = document.getElementById('req-doc-notes').value.trim();
+        const fileInput = document.getElementById('req-file-names');
+
+        const attachments = fileInput && fileInput.files
+          ? Array.from(fileInput.files).map((f) => `${f.name} (${Math.max(1, Math.round(f.size / 1024))} KB)`)
+          : [];
+
+        const prevTickets = getPreviousTicketsByEmail(email);
+        const isFirstFree = prevTickets.length === 0 && consultMode === 'auto_first' && category === 'prima_consulenza';
+        const amount = isFirstFree ? 0 : getCategoryBaseAmount(category, cafSubservice);
+
+        let paymentStatus = 'Gratuito';
+        let status = 'Nuova';
+        if (!isFirstFree && amount > 0) {
+          paymentStatus = 'In attesa di pagamento';
+          status = 'In attesa pagamento';
+        } else if (!isFirstFree && category === 'caf_patronato') {
+          paymentStatus = 'Gratuito';
+        }
+
+        const nextNumber = String(appState.tickets.length + 1).padStart(3, '0');
+        const year = new Date().getFullYear();
+        const code = `PLC-${year}-${nextNumber}-${Math.floor(10 + Math.random() * 89)}`;
+        const id = `tkt_${Date.now()}`;
+
+        const newTicket = {
+          id,
+          code,
+          createdAt: new Date().toISOString(),
+          name,
+          email,
+          phone,
+          company,
+          consultMode,
+          isFirstFree,
+          category,
+          cafSubservice,
+          urgency,
+          description,
+          docNotes,
+          attachments,
+          status,
+          paymentStatus,
+          amount,
+          quoteItems: amount > 0 ? [{ id: `qi_${Date.now()}`, description: CATEGORY_LABELS[category], amount }] : [],
+          quoteNote: '',
+          paymentMethod: '',
+          paidAt: '',
+          messages: []
+        };
+
+        appState.tickets.unshift(newTicket);
+        appState.lastCreatedTicketId = id;
+        appState.selectedConsultantTicketId = id;
+        appState.clientSearchTerm = email;
+        saveTickets();
+
+        const createdBox = document.getElementById('ticket-created-box');
+        document.getElementById('created-ticket-code').textContent = code;
+        document.getElementById('created-ticket-summary').innerHTML =
+          `Pratica <strong>${escapeHtml(code)}</strong> intestata a <strong>${escapeHtml(name)}</strong> · Stato pagamento: <strong>${escapeHtml(paymentStatus)}</strong> · Importo: <strong>${formatEuro(amount)}</strong>.`;
+        createdBox.classList.remove('hidden');
+
+        document.getElementById('client-search-input').value = email;
+        renderClientTicketsList();
+        renderConsultantArea();
+        showToast(`Richiesta ${code} inviata con successo.`, 'success');
+      } catch (err) {
+        console.error(err);
+        showToast('Errore durante il salvataggio della richiesta.', 'error');
+      }
+    }
+
+    function resetNewRequestForm() {
+      const form = document.getElementById('new-request-form');
+      form.reset();
+      const modeSelect = document.getElementById('req-consult-mode');
+      delete modeSelect.dataset.manualOverride;
+      document.getElementById('caf-subservice-wrapper').classList.add('hidden');
+      document.getElementById('ticket-created-box').classList.add('hidden');
+      evaluateClientEligibility();
+    }
+
+    function goToCreatedTicketStatus() {
+      if (appState.lastCreatedTicketId) {
+        const t = appState.tickets.find((item) => item.id === appState.lastCreatedTicketId);
+        if (t) {
+          document.getElementById('client-search-input').value = t.code;
+          appState.clientSearchTerm = t.code;
+        }
+      }
+      switchView('stato');
+    }
+
+    function prefillAndGoToRequest(categoryKey) {
+      switchView('nuova');
+      const catEl = document.getElementById('req-category');
+      if (catEl) {
+        catEl.value = categoryKey;
+        handleCategoryChange();
+      }
+    }
+
+    // =====================================================================
+    // RENDER LISTINO PUBBLICO & COMPLETO
+    // =====================================================================
+    function renderPublicRates() {
+      const container = document.getElementById('public-rates-list');
+      if (!container) return;
+      container.innerHTML = appState.rates
+        .slice(0, 6)
+        .map(
+          (r) => `
+          <div class="py-2.5 flex items-start justify-between gap-3">
+            <div>
+              <div class="font-semibold text-navy leading-snug">${escapeHtml(r.title)}</div>
+              <div class="text-[11px] text-muted">${escapeHtml(r.note || '')}</div>
+            </div>
+            <span class="font-bold text-navy shrink-0">${Number(r.amount) === 0 ? '€0 / Var.' : formatEuro(r.amount)}</span>
+          </div>
+        `
+        )
+        .join('');
+    }
+
+    function renderFullPriceList() {
+      const grid = document.getElementById('full-price-list-grid');
+      if (!grid) return;
+      grid.innerHTML = appState.rates
+        .map(
+          (r) => `
+          <div class="rounded-xl bg-alabaster/80 border border-borderstone p-4 flex items-start justify-between gap-4">
+            <div class="space-y-1">
+              <span class="text-[10px] font-bold uppercase tracking-wider text-teal">${escapeHtml(CATEGORY_LABELS[r.category] || r.category)}</span>
+              <h4 class="text-sm font-bold text-navy">${escapeHtml(r.title)}</h4>
+              <p class="text-xs text-muted leading-relaxed">${escapeHtml(r.note || '')}</p>
+            </div>
+            <div class="text-right shrink-0">
+              <div class="text-base font-bold text-navy">${Number(r.amount) === 0 ? '€0' : formatEuro(r.amount)}</div>
+              <div class="text-[10px] text-muted">${Number(r.amount) === 0 ? '1° contatto / conv.' : 'Tariffa indicativa'}</div>
+            </div>
+          </div>
+        `
+        )
+        .join('');
+    }
+
+    // =====================================================================
+    // VISTA CLIENTE: STATO PRATICA, PREVENTIVI & PAGAMENTI
+    // =====================================================================
+    function handleClientSearch(event) {
+      event.preventDefault();
+      appState.clientSearchTerm = document.getElementById('client-search-input').value.trim();
+      renderClientTicketsList();
+    }
+
+    function renderClientTicketsList() {
+      const container = document.getElementById('client-tickets-list');
+      if (!container) return;
+
+      const q = (appState.clientSearchTerm || '').trim().toLowerCase();
+      let list = [...appState.tickets];
+      if (q) {
+        list = list.filter(
+          (t) =>
+            (t.code || '').toLowerCase().includes(q) ||
+            (t.email || '').toLowerCase().includes(q) ||
+            (t.name || '').toLowerCase().includes(q)
+        );
+      } else {
+        list = list.slice(0, 3);
+      }
+
+      if (list.length === 0) {
+        container.innerHTML = `
+          <div class="rounded-xl bg-alabaster border border-borderstone p-6 text-center text-sm text-muted">
+            Nessuna pratica trovata per "<strong>${escapeHtml(q)}</strong>". Verifica il codice pratica o l'email utilizzata in fase di invio.
+          </div>
+        `;
+        return;
+      }
+
+      container.innerHTML = list
+        .map((t) => {
+          const quoteHtml =
+            t.quoteItems && t.quoteItems.length > 0
+              ? `
+              <div class="rounded-xl bg-alabaster border border-borderstone p-3.5 space-y-2">
+                <div class="text-xs font-bold uppercase tracking-wider text-navy">Dettaglio Preventivo / Voci Economiche</div>
+                <div class="divide-y divide-borderstone text-xs">
+                  ${t.quoteItems
+                    .map(
+                      (item) => `
+                    <div class="py-1.5 flex items-center justify-between gap-2">
+                      <span class="text-ink">${escapeHtml(item.description)}</span>
+                      <span class="font-bold text-navy">${formatEuro(item.amount)}</span>
+                    </div>
+                  `
+                    )
+                    .join('')}
+                </div>
+                ${t.quoteNote ? `<p class="text-[11px] text-muted pt-1">${escapeHtml(t.quoteNote)}</p>` : ''}
+              </div>
+            `
+              : '';
+
+          const messagesHtml =
+            t.messages && t.messages.length > 0
+              ? `
+              <div class="space-y-2">
+                <div class="text-xs font-bold uppercase tracking-wider text-navy">Riscontri dello studio</div>
+                ${t.messages
+                  .map(
+                    (m) => `
+                  <div class="rounded-xl p-3.5 text-xs sm:text-sm border ${
+                    m.sender === 'consultant'
+                      ? 'bg-navy/5 border-navy/20 text-ink'
+                      : 'bg-alabaster border-borderstone text-ink'
+                  }">
+                    <div class="flex items-center justify-between gap-2 text-[11px] text-muted mb-1">
+                      <strong class="text-navy">${escapeHtml(m.author)}</strong>
+                      <span>${escapeHtml(m.time)}</span>
+                    </div>
+                    <p class="whitespace-pre-line leading-relaxed">${escapeHtml(m.text)}</p>
+                  </div>
+                `
+                  )
+                  .join('')}
+              </div>
+            `
+              : `<p class="text-xs text-muted italic">In attesa di primo riscontro da parte del Dott. Emiliano Palumbo.</p>`;
+
+          const canPay = t.paymentStatus === 'In attesa di pagamento' && Number(t.amount) > 0;
+
+          return `
+            <article class="print-card rounded-2xl border border-borderstone bg-surface p-5 sm:p-6 shadow-soft space-y-4">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-borderstone pb-3.5">
+                <div>
+                  <div class="flex items-center gap-2 flex-wrap">
+                    <span class="font-mono text-xs font-bold px-2.5 py-1 rounded-lg bg-navy text-white">${escapeHtml(t.code)}</span>
+                    <span class="text-sm font-bold text-navy">${escapeHtml(t.name)}</span>
+                    <span class="text-xs text-muted">(${escapeHtml(t.company)})</span>
+                  </div>
+                  <div class="text-xs text-muted mt-1">
+                    ${escapeHtml(CATEGORY_LABELS[t.category] || t.category)}
+                    ${t.cafSubservice ? ` · <strong>${escapeHtml(t.cafSubservice)}</strong>` : ''}
+                    · Inviata il ${escapeHtml(formatDateTime(t.createdAt))}
+                  </div>
+                </div>
+
+                <div class="flex items-center gap-2 flex-wrap">
+                  ${renderStatusBadge(t.status)}
+                  ${renderPaymentBadge(t.paymentStatus)}
+                  <span class="text-base font-bold text-navy px-2">${formatEuro(t.amount)}</span>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                <div class="rounded-xl bg-alabaster/70 p-3.5 border border-borderstone space-y-1">
+                  <div class="text-[11px] font-bold uppercase tracking-wider text-navy">Descrizione caso</div>
+                  <p class="text-ink/90 whitespace-pre-line leading-relaxed">${escapeHtml(t.description)}</p>
+                </div>
+                <div class="rounded-xl bg-alabaster/70 p-3.5 border border-borderstone space-y-2">
+                  <div class="text-[11px] font-bold uppercase tracking-wider text-navy">Note documentali &amp; allegati</div>
+                  <p class="text-xs text-ink/90 whitespace-pre-line">${escapeHtml(t.docNotes || 'Nessuna nota inserita.')}</p>
+                  ${
+                    t.attachments && t.attachments.length
+                      ? `<div class="flex flex-wrap gap-1.5">${t.attachments.map((a) => `<span class="px-2 py-0.5 rounded bg-surface border border-borderstone text-[11px] text-navy">${escapeHtml(a)}</span>`).join('')}</div>`
+                      : ''
+                  }
+                  <form onsubmit="handleClientAddNote(event, '${t.id}')" class="pt-2 border-t border-borderstone flex gap-2">
+                    <input
+                      type="text"
+                      placeholder="Aggiungi nota documentale..."
+                      class="flex-1 rounded-lg border border-borderstone bg-surface px-2.5 py-1.5 text-xs text-ink"
+                    />
+                    <button type="submit" class="px-3 py-1.5 rounded-lg bg-navy text-white text-xs font-semibold cursor-pointer shrink-0">
+                      Salva
+                    </button>
+                  </form>
+                </div>
+              </div>
+
+              ${quoteHtml}
+              ${messagesHtml}
+
+              ${
+                t.paymentStatus === 'Pagato' && t.paidAt
+                  ? `<div class="rounded-xl bg-forest/10 border border-forest/30 px-4 py-2.5 text-xs text-forest flex items-center justify-between flex-wrap gap-2">
+                      <span><strong>Pagamento confermato</strong> (${escapeHtml(t.paymentMethod || 'Regolarizzato')}) in data ${escapeHtml(t.paidAt)}.</span>
+                      <button type="button" onclick="window.print()" class="font-bold underline cursor-pointer no-print">Stampa ricevuta / riepilogo</button>
+                    </div>`
+                  : ''
+              }
+
+              <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-borderstone no-print">
+                <button type="button" onclick="window.print()" class="px-3.5 py-2 rounded-xl bg-alabaster hover:bg-borderstone/60 text-navy text-xs font-semibold cursor-pointer">
+                  Stampa riepilogo pratica
+                </button>
+                ${
+                  canPay
+                    ? `<button type="button" onclick="openPaymentModal('${t.id}')" class="px-5 py-2.5 rounded-xl bg-gold hover:bg-amber-500 text-navy font-bold text-xs sm:text-sm shadow-soft transition cursor-pointer">
+                        Paga ora (${formatEuro(t.amount)})
+                      </button>`
+                    : ''
+                }
+              </div>
+            </article>
+          `;
+        })
+        .join('');
+    }
+
+    function handleClientAddNote(event, ticketId) {
+      event.preventDefault();
+      const input = event.target.querySelector('input');
+      const note = (input ? input.value : '').trim();
+      if (!note) return;
+
+      const t = appState.tickets.find((item) => item.id === ticketId);
+      if (!t) return;
+
+      const stamp = `[${formatDateTime(new Date().toISOString())}] ${note}`;
+      t.docNotes = t.docNotes ? `${t.docNotes}\n${stamp}` : stamp;
+      input.value = '';
+      saveTickets();
+      renderClientTicketsList();
+      renderConsultantArea();
+      showToast('Nota documentale aggiunta alla pratica.', 'success');
+    }
+
+    // =====================================================================
+    // MODALE PAGAMENTO DIRETTO CLIENTE
+    // =====================================================================
+    function openPaymentModal(ticketId) {
+      const t = appState.tickets.find((item) => item.id === ticketId);
+      if (!t) return;
+      appState.paymentModalTicketId = ticketId;
+      document.getElementById('pay-modal-code').textContent = t.code;
+      document.getElementById('pay-modal-desc').textContent = `${t.name} · ${CATEGORY_LABELS[t.category] || t.category}`;
+      document.getElementById('pay-modal-amount').textContent = formatEuro(t.amount);
+      document.getElementById('pay-card-holder').value = t.name;
+      togglePaymentMethodFields();
+      document.getElementById('payment-modal').classList.remove('hidden');
+    }
+
+    function closePaymentModal() {
+      appState.paymentModalTicketId = null;
+      document.getElementById('payment-modal').classList.add('hidden');
+    }
+
+    function togglePaymentMethodFields() {
+      const method = document.getElementById('pay-method-select').value;
+      const isCard = method.includes('Carta');
+      document.getElementById('pay-card-fields').classList.toggle('hidden', !isCard);
+      document.getElementById('pay-transfer-fields').classList.toggle('hidden', isCard);
+    }
+
+    function confirmDirectPayment() {
+      const ticketId = appState.paymentModalTicketId;
+      const t = appState.tickets.find((item) => item.id === ticketId);
+      if (!t) return;
+
+      const method = document.getElementById('pay-method-select').value;
+      const nowStr = formatDateTime(new Date().toISOString());
+
+      t.paymentStatus = 'Pagato';
+      t.paymentMethod = method;
+      t.paidAt = nowStr;
+      if (t.status === 'In attesa pagamento') {
+        t.status = 'In lavorazione';
+      }
+      t.messages.push({
+        sender: 'client',
+        author: `${t.name} (Pagamento registrato)`,
+        time: nowStr,
+        text: `Pagamento di ${formatEuro(t.amount)} completato tramite ${method}.`
+      });
+
+      saveTickets();
+      closePaymentModal();
+      renderClientTicketsList();
+      renderConsultantArea();
+      showToast(`Pagamento per ${t.code} confermato.`, 'success');
+    }
+
+    // =====================================================================
+    // AREA CONSULENTE: AUTENTICAZIONE, FILTRI, PREVENTIVI & RISPOSTE
+    // =====================================================================
+    function syncQuickAccessToggles() {
+      const t1 = document.getElementById('quick-access-toggle');
+      const t2 = document.getElementById('dashboard-quick-access-toggle');
+      if (t1) t1.checked = !!appState.settings.quickAccess;
+      if (t2) t2.checked = !!appState.settings.quickAccess;
+    }
+
+    function toggleQuickAccess(enabled) {
+      appState.settings.quickAccess = !!enabled;
+      saveSettings();
+      syncQuickAccessToggles();
+      if (enabled) {
+        appState.consultantAuthenticated = true;
+        renderConsultantArea();
+        showToast('Accesso rapido senza PIN attivato.', 'success');
+      } else {
+        showToast('Accesso rapido senza PIN disattivato.', 'success');
+      }
+    }
+
+    function handleConsultantPinLogin(event) {
+      event.preventDefault();
+      const pin = document.getElementById('consultant-pin-input').value.trim();
+      if (pin === String(appState.settings.pin || '1234')) {
+        appState.consultantAuthenticated = true;
+        document.getElementById('consultant-pin-input').value = '';
+        renderConsultantArea();
+        showToast('Accesso all’Area Consulente effettuato.', 'success');
+      } else {
+        showToast('PIN non valido. PIN predefinito: 1234.', 'error');
+      }
+    }
+
+    function lockConsultantSession() {
+      appState.consultantAuthenticated = false;
+      appState.settings.quickAccess = false;
+      saveSettings();
+      syncQuickAccessToggles();
+      renderConsultantArea();
+      showToast('Sessione Area Consulente bloccata.', 'success');
+    }
+
+    function updateConsultantBadge() {
+      const badge = document.getElementById('consultant-badge-count');
+      if (badge) badge.textContent = String(appState.tickets.length);
+    }
+
+    function getFilteredConsultantTickets() {
+      const statusF = document.getElementById('filter-status')?.value || 'Tutte';
+      const catF = document.getElementById('filter-category')?.value || 'Tutte';
+      const payF = document.getElementById('filter-payment')?.value || 'Tutti';
+      const searchF = (document.getElementById('filter-search')?.value || '').trim().toLowerCase();
+
+      return appState.tickets.filter((t) => {
+        if (statusF !== 'Tutte' && t.status !== statusF) return false;
+        if (catF !== 'Tutte' && t.category !== catF) return false;
+        if (payF !== 'Tutti' && t.paymentStatus !== payF) return false;
+        if (searchF) {
+          const hay = `${t.code} ${t.name} ${t.email} ${t.company} ${t.description}`.toLowerCase();
+          if (!hay.includes(searchF)) return false;
+        }
+        return true;
+      });
+    }
+
+    function renderConsultantArea() {
+      const gate = document.getElementById('consultant-auth-gate');
+      const dash = document.getElementById('consultant-dashboard');
+      if (!gate || !dash) return;
+
+      if (!appState.consultantAuthenticated) {
+        gate.classList.remove('hidden');
+        dash.classList.add('hidden');
+        return;
+      }
+
+      gate.classList.add('hidden');
+      dash.classList.remove('hidden');
+      renderConsultantKpis();
+
+      const filtered = getFilteredConsultantTickets();
+      const countEl = document.getElementById('filtered-tickets-count');
+      if (countEl) countEl.textContent = `${filtered.length} ${filtered.length === 1 ? 'pratica' : 'pratiche'}`;
+
+      const listEl = document.getElementById('consultant-tickets-list');
+      if (listEl) {
+        if (filtered.length === 0) {
+          listEl.innerHTML = `<div class="rounded-xl bg-alabaster border border-borderstone p-4 text-xs text-muted text-center">Nessuna pratica corrisponde ai filtri selezionati.</div>`;
+        } else {
+          listEl.innerHTML = filtered
+            .map((t) => {
+              const prevCount = getPreviousTicketsByEmail(t.email).length;
+              const isSelected = t.id === appState.selectedConsultantTicketId;
+              return `
+                <button
+                  type="button"
+                  onclick="selectConsultantTicket('${t.id}')"
+                  class="w-full text-left rounded-xl p-3.5 border transition cursor-pointer space-y-1.5 ${
+                    isSelected
+                      ? 'bg-navy/5 border-navy shadow-soft'
+                      : 'bg-alabaster/70 hover:bg-alabaster border-borderstone'
+                  }"
+                >
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="font-mono text-xs font-bold text-navy">${escapeHtml(t.code)}</span>
+                    <span class="text-xs font-bold text-navy">${formatEuro(t.amount)}</span>
+                  </div>
+                  <div class="text-sm font-bold text-navy truncate">${escapeHtml(t.name)} <span class="font-normal text-xs text-muted">· ${escapeHtml(t.company)}</span></div>
+                  <div class="text-[11px] text-muted truncate">${escapeHtml(CATEGORY_LABELS[t.category] || t.category)}</div>
+                  <div class="flex items-center justify-between gap-1.5 pt-1 flex-wrap">
+                    <div class="flex items-center gap-1.5 flex-wrap">
+                      ${renderStatusBadge(t.status)}
+                      ${renderPaymentBadge(t.paymentStatus)}
+                    </div>
+                    <span class="text-[11px] font-semibold text-teal">Storico: ${prevCount}</span>
+                  </div>
+                </button>
+              `;
+            })
+            .join('');
+        }
+      }
+
+      if (!appState.selectedConsultantTicketId && filtered.length > 0) {
+        appState.selectedConsultantTicketId = filtered[0].id;
+      }
+      renderConsultantTicketDetail();
+      renderConsultantRatesEditor();
+    }
+
+    function renderConsultantKpis() {
+      const kpiEl = document.getElementById('consultant-kpis');
+      if (!kpiEl) return;
+
+      const totalTickets = appState.tickets.length;
+      const pendingPay = appState.tickets.filter((t) => t.paymentStatus === 'In attesa di pagamento').length;
+      const totalCollected = appState.tickets
+        .filter((t) => t.paymentStatus === 'Pagato')
+        .reduce((acc, t) => acc + (Number(t.amount) || 0), 0);
+      const totalQuotedPending = appState.tickets
+        .filter((t) => t.paymentStatus === 'In attesa di pagamento')
+        .reduce((acc, t) => acc + (Number(t.amount) || 0), 0);
+
+      kpiEl.innerHTML = `
+        <div class="bg-surface rounded-2xl border border-borderstone p-4 shadow-soft">
+          <div class="text-[11px] font-bold uppercase tracking-wider text-muted">Pratiche totali</div>
+          <div class="text-2xl font-bold text-navy mt-1">${totalTickets}</div>
+        </div>
+        <div class="bg-surface rounded-2xl border border-borderstone p-4 shadow-soft">
+          <div class="text-[11px] font-bold uppercase tracking-wider text-amberpay">In attesa pagamento</div>
+          <div class="text-2xl font-bold text-amberpay mt-1">${pendingPay} <span class="text-xs font-semibold text-muted">(${formatEuro(totalQuotedPending)})</span></div>
+        </div>
+        <div class="bg-surface rounded-2xl border border-borderstone p-4 shadow-soft">
+          <div class="text-[11px] font-bold uppercase tracking-wider text-forest">Incassato registrato</div>
+          <div class="text-2xl font-bold text-forest mt-1">${formatEuro(totalCollected)}</div>
+        </div>
+        <div class="bg-surface rounded-2xl border border-borderstone p-4 shadow-soft">
+          <div class="text-[11px] font-bold uppercase tracking-wider text-navy">Voci a listino</div>
+          <div class="text-2xl font-bold text-navy mt-1">${appState.rates.length}</div>
+        </div>
+      `;
+    }
+
+    function selectConsultantTicket(ticketId) {
+      appState.selectedConsultantTicketId = ticketId;
+      renderConsultantArea();
+    }
+
+    function renderConsultantTicketDetail() {
+      const container = document.getElementById('consultant-ticket-detail');
+      if (!container) return;
+
+      const t = appState.tickets.find((item) => item.id === appState.selectedConsultantTicketId);
+      if (!t) {
+        container.innerHTML = `<p class="text-sm text-muted">Seleziona una pratica dall'elenco per visualizzare i dettagli.</p>`;
+        return;
+      }
+
+      const prevTickets = getPreviousTicketsByEmail(t.email);
+      const prevCount = prevTickets.length;
+      const quoteItems = Array.isArray(t.quoteItems) ? t.quoteItems : [];
+      const quoteTotal = quoteItems.reduce((sum, item) => sum + (Number(item.amount) || 0), 0);
+
+      const quoteRowsHtml = quoteItems.length
+        ? quoteItems
+            .map(
+              (qi, idx) => `
+            <div class="flex items-center justify-between gap-2 bg-surface rounded-xl px-3 py-2 border border-borderstone text-xs">
+              <span class="text-ink font-medium">${escapeHtml(qi.description)}</span>
+              <div class="flex items-center gap-2 shrink-0">
+                <strong class="text-navy">${formatEuro(qi.amount)}</strong>
+                <button type="button" onclick="removeQuoteItem('${t.id}', ${idx})" class="text-crimson font-bold px-1.5 cursor-pointer" title="Rimuovi voce">✕</button>
+              </div>
+            </div>
+          `
+            )
+            .join('')
+        : `<p class="text-xs text-muted">Nessuna voce di preventivo aggiunta. Puoi aggiungerne una o impostare direttamente l'importo totale.</p>`;
+
+      const messagesHtml =
+        t.messages && t.messages.length
+          ? t.messages
+              .map(
+                (m) => `
+              <div class="rounded-xl p-3.5 text-xs sm:text-sm border ${
+                m.sender === 'consultant' ? 'bg-navy/5 border-navy/20' : 'bg-alabaster border-borderstone'
+              }">
+                <div class="flex items-center justify-between gap-2 text-[11px] text-muted mb-1">
+                  <strong class="text-navy">${escapeHtml(m.author)}</strong>
+                  <span>${escapeHtml(m.time)}</span>
+                </div>
+                <p class="whitespace-pre-line leading-relaxed">${escapeHtml(m.text)}</p>
+              </div>
+            `
+              )
+              .join('')
+          : `<p class="text-xs text-muted italic">Nessun messaggio ancora inviato su questa pratica.</p>`;
+
+      container.innerHTML = `
+        <div class="space-y-6">
+          <!-- Intestazione pratica e contatore consulenze precedenti -->
+          <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-3 border-b border-borderstone pb-4">
+            <div class="space-y-1">
+              <div class="flex items-center gap-2 flex-wrap">
+                <span class="font-mono text-xs font-bold px-2.5 py-1 rounded-lg bg-navy text-white">${escapeHtml(t.code)}</span>
+                <span class="px-2.5 py-0.5 rounded-full text-xs font-bold ${
+                  prevCount <= 1 ? 'bg-forest/15 text-forest' : 'bg-amberpay/15 text-amberpay'
+                }">
+                  Consulenze precedenti del cliente: ${prevCount}
+                </span>
+              </div>
+              <h3 class="text-xl font-bold text-navy">${escapeHtml(t.name)} <span class="text-sm font-normal text-muted">· ${escapeHtml(t.company)}</span></h3>
+              <div class="text-xs text-muted">
+                Email: <strong class="text-ink">${escapeHtml(t.email)}</strong> · Tel: <strong class="text-ink">${escapeHtml(t.phone)}</strong> · Urgenza: <strong class="text-navy">${escapeHtml(t.urgency)}</strong>
+              </div>
+              <div class="text-xs font-semibold text-teal">
+                Categoria: ${escapeHtml(CATEGORY_LABELS[t.category] || t.category)} ${t.cafSubservice ? `(${escapeHtml(t.cafSubservice)})` : ''}
+              </div>
+            </div>
+            <div class="flex items-center gap-2 flex-wrap">
+              ${renderStatusBadge(t.status)}
+              ${renderPaymentBadge(t.paymentStatus)}
+            </div>
+          </div>
+
+          <!-- Descrizione & Documenti -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+            <div class="rounded-xl bg-alabaster/70 p-3.5 border border-borderstone">
+              <div class="text-[11px] font-bold uppercase tracking-wider text-navy mb-1">Descrizione caso</div>
+              <p class="text-ink/90 whitespace-pre-line leading-relaxed">${escapeHtml(t.description)}</p>
+            </div>
+            <div class="rounded-xl bg-alabaster/70 p-3.5 border border-borderstone space-y-1.5">
+              <div class="text-[11px] font-bold uppercase tracking-wider text-navy mb-1">Note documentali &amp; allegati</div>
+              <p class="text-xs text-ink/90 whitespace-pre-line">${escapeHtml(t.docNotes || 'Nessuna nota documentale.')}</p>
+              ${
+                t.attachments && t.attachments.length
+                  ? `<div class="flex flex-wrap gap-1.5 pt-1">${t.attachments.map((a) => `<span class="px-2 py-0.5 rounded bg-surface border border-borderstone text-[11px] text-navy">${escapeHtml(a)}</span>`).join('')}</div>`
+                  : ''
+              }
+            </div>
+          </div>
+
+          <!-- Controlli Stato Pratica, Importo Totale e Stato Pagamento -->
+          <div class="rounded-2xl bg-alabaster border border-borderstone p-4 space-y-3.5">
+            <div class="text-xs font-bold uppercase tracking-wider text-navy">Stato Pratica, Importo Dovuto &amp; Pagamento</div>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+              <div>
+                <label for="detail-status" class="block text-[11px] font-semibold text-muted mb-1">Stato pratica</label>
+                <select id="detail-status" class="w-full rounded-xl border border-borderstone bg-surface px-3 py-2 text-xs sm:text-sm font-medium text-navy">
+                  <option value="Nuova" ${t.status === 'Nuova' ? 'selected' : ''}>Nuova</option>
+                  <option value="In lavorazione" ${t.status === 'In lavorazione' ? 'selected' : ''}>In lavorazione</option>
+                  <option value="In attesa pagamento" ${t.status === 'In attesa pagamento' ? 'selected' : ''}>In attesa pagamento</option>
+                  <option value="Risposta inviata" ${t.status === 'Risposta inviata' ? 'selected' : ''}>Risposta inviata</option>
+                  <option value="Chiusa" ${t.status === 'Chiusa' ? 'selected' : ''}>Chiusa</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="detail-amount" class="block text-[11px] font-semibold text-muted mb-1">Importo dovuto (€)</label>
+                <input
+                  id="detail-amount"
+                  type="number"
+                  min="0"
+                  step="5"
+                  value="${Number(t.amount) || 0}"
+                  class="w-full rounded-xl border border-borderstone bg-surface px-3 py-2 text-xs sm:text-sm font-bold text-navy"
+                />
+              </div>
+
+              <div>
+                <label for="detail-payment" class="block text-[11px] font-semibold text-muted mb-1">Stato pagamento</label>
+                <select id="detail-payment" class="w-full rounded-xl border border-borderstone bg-surface px-3 py-2 text-xs sm:text-sm font-medium text-navy">
+                  <option value="Gratuito" ${t.paymentStatus === 'Gratuito' ? 'selected' : ''}>Gratuito</option>
+                  <option value="In attesa di pagamento" ${t.paymentStatus === 'In attesa di pagamento' ? 'selected' : ''}>In attesa di pagamento</option>
+                  <option value="Pagato" ${t.paymentStatus === 'Pagato' ? 'selected' : ''}>Pagato</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-2 pt-1">
+              <button type="button" onclick="saveTicketBilling('${t.id}')" class="px-4 py-2 rounded-xl bg-navy hover:bg-navylight text-white text-xs font-semibold cursor-pointer">
+                Salva Stato &amp; Importo
+              </button>
+              <button type="button" onclick="requestPaymentForTicket('${t.id}')" class="px-3.5 py-2 rounded-xl bg-amberpay/15 hover:bg-amberpay/25 text-amberpay border border-amberpay/30 text-xs font-semibold cursor-pointer">
+                Invia Richiesta Pagamento
+              </button>
+              <button type="button" onclick="markTicketPaid('${t.id}')" class="px-3.5 py-2 rounded-xl bg-forest/15 hover:bg-forest/25 text-forest border border-forest/30 text-xs font-semibold cursor-pointer">
+                Conferma Pagamento
+              </button>
+            </div>
+          </div>
+
+          <!-- Composizione Preventivo per la Pratica -->
+          <div class="rounded-2xl bg-alabaster/80 border border-gold/40 p-4 space-y-3">
+            <div class="flex items-center justify-between gap-2 flex-wrap">
+              <div>
+                <div class="text-xs font-bold uppercase tracking-wider text-navy">Preventivo dettagliato della pratica</div>
+                <div class="text-[11px] text-muted">Somma voci preventivo: <strong>${formatEuro(quoteTotal)}</strong></div>
+              </div>
+              <button type="button" onclick="applyQuoteTotalToAmount('${t.id}')" class="px-3 py-1.5 rounded-xl bg-surface hover:bg-gold/15 border border-borderstone text-xs font-semibold text-navy cursor-pointer">
+                Applica totale al dovuto (${formatEuro(quoteTotal)})
+              </button>
+            </div>
+
+            <div class="space-y-2">${quoteRowsHtml}</div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-12 gap-2 pt-1">
+              <input
+                id="quote-item-desc"
+                type="text"
+                placeholder="Voce di preventivo (es. Analisi contrattuale / Diffida)"
+                class="sm:col-span-7 rounded-xl border border-borderstone bg-surface px-3 py-2 text-xs text-ink"
+              />
+              <input
+                id="quote-item-amt"
+                type="number"
+                min="0"
+                step="5"
+                placeholder="€"
+                class="sm:col-span-3 rounded-xl border border-borderstone bg-surface px-3 py-2 text-xs font-bold text-navy"
+              />
+              <button type="button" onclick="addQuoteItem('${t.id}')" class="sm:col-span-2 py-2 rounded-xl bg-navy hover:bg-navylight text-white text-xs font-semibold cursor-pointer">
+                + Voce
+              </button>
+            </div>
+
+            <div>
+              <label for="quote-note-input" class="block text-[11px] font-semibold text-muted mb-1">Nota di preventivo / perimetro / deviazione a partner</label>
+              <input
+                id="quote-note-input"
+                type="text"
+                value="${escapeHtml(t.quoteNote || '')}"
+                placeholder="Es. Include disamina stragiudiziale; eventuale giudizio demandato a legale partner previa comunicazione."
+                class="w-full rounded-xl border border-borderstone bg-surface px-3 py-2 text-xs text-ink"
+              />
+            </div>
+
+            <div class="flex justify-end">
+              <button type="button" onclick="saveQuoteAndSendRequest('${t.id}')" class="px-4 py-2 rounded-xl bg-gold hover:bg-amber-500 text-navy font-bold text-xs cursor-pointer">
+                Salva Preventivo &amp; Invia Richiesta Pagamento
+              </button>
+            </div>
+          </div>
+
+          <!-- Storico Messaggi e Invio Risposta Consulente -->
+          <div class="space-y-3">
+            <div class="text-xs font-bold uppercase tracking-wider text-navy">Storico messaggi &amp; risposte</div>
+            <div class="space-y-2.5 max-h-[260px] overflow-y-auto pr-1">${messagesHtml}</div>
+
+            <form onsubmit="handleSendConsultantReply(event, '${t.id}')" class="space-y-2.5 pt-2 border-t border-borderstone">
+              <label for="consultant-reply-text" class="block text-xs font-bold uppercase tracking-wider text-navy">
+                Scrivi risposta / riscontro stragiudiziale / elenco documenti / nota deviazione partner
+              </label>
+              <textarea
+                id="consultant-reply-text"
+                rows="3"
+                required
+                placeholder="Scrivi qui il riscontro per il cliente, l'elenco documenti necessari o l'eventuale segnalazione/deviazione a professionista partner previa comunicazione..."
+                class="w-full rounded-xl border border-borderstone bg-alabaster/70 px-3.5 py-2.5 text-sm text-ink focus:bg-surface focus:border-navy focus:outline-none"
+              ></textarea>
+              <div class="flex justify-end">
+                <button type="submit" class="px-5 py-2.5 rounded-xl bg-navy hover:bg-navylight text-white text-xs sm:text-sm font-semibold shadow-soft cursor-pointer">
+                  Invia Risposta al Cliente
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      `;
+    }
+
+    function saveTicketBilling(ticketId) {
+      const t = appState.tickets.find((item) => item.id === ticketId);
+      if (!t) return;
+      t.status = document.getElementById('detail-status').value;
+      t.amount = Math.max(0, Number(document.getElementById('detail-amount').value) || 0);
+      t.paymentStatus = document.getElementById('detail-payment').value;
+      if (t.paymentStatus === 'Pagato' && !t.paidAt) {
+        t.paidAt = formatDateTime(new Date().toISOString());
+        t.paymentMethod = t.paymentMethod || 'Confermato dal consulente';
+      }
+      saveTickets();
+      renderConsultantArea();
+      renderClientTicketsList();
+      showToast(`Pratica ${t.code} aggiornata.`, 'success');
+    }
+
+    function requestPaymentForTicket(ticketId) {
+      const t = appState.tickets.find((item) => item.id === ticketId);
+      if (!t) return;
+      const amt = Math.max(0, Number(document.getElementById('detail-amount').value) || Number(t.amount) || 0);
+      t.amount = amt;
+      if (amt > 0) {
+        t.paymentStatus = 'In attesa di pagamento';
+        t.status = 'In attesa pagamento';
+      } else {
+        t.paymentStatus = 'Gratuito';
+      }
+      saveTickets();
+      renderConsultantArea();
+      renderClientTicketsList();
+      showToast(`Richiesta di pagamento (${formatEuro(t.amount)}) inviata per ${t.code}.`, 'success');
+    }
+
+    function markTicketPaid(ticketId) {
+      const t = appState.tickets.find((item) => item.id === ticketId);
+      if (!t) return;
+      t.amount = Math.max(0, Number(document.getElementById('detail-amount').value) || Number(t.amount) || 0);
+      t.paymentStatus = 'Pagato';
+      t.paymentMethod = t.paymentMethod || 'Confermato dal consulente';
+      t.paidAt = formatDateTime(new Date().toISOString());
+      if (t.status === 'In attesa pagamento' || t.status === 'Nuova') {
+        t.status = 'In lavorazione';
+      }
+      saveTickets();
+      renderConsultantArea();
+      renderClientTicketsList();
+      showToast(`Pagamento per ${t.code} segnato come confermato.`, 'success');
+    }
+
+    function addQuoteItem(ticketId) {
+      const t = appState.tickets.find((item) => item.id === ticketId);
+      if (!t) return;
+      const descEl = document.getElementById('quote-item-desc');
+      const amtEl = document.getElementById('quote-item-amt');
+      const description = (descEl?.value || '').trim();
+      const amount = Math.max(0, Number(amtEl?.value) || 0);
+
+      if (!description) {
+        showToast('Inserisci la descrizione della voce di preventivo.', 'error');
+        return;
+      }
+
+      if (!Array.isArray(t.quoteItems)) t.quoteItems = [];
+      t.quoteItems.push({ id: `qi_${Date.now()}`, description, amount });
+      t.quoteNote = (document.getElementById('quote-note-input')?.value || '').trim();
+      saveTickets();
+      renderConsultantTicketDetail();
+      showToast('Voce aggiunta al preventivo.', 'success');
+    }
+
+    function removeQuoteItem(ticketId, index) {
+      const t = appState.tickets.find((item) => item.id === ticketId);
+      if (!t || !Array.isArray(t.quoteItems)) return;
+      t.quoteItems.splice(index, 1);
+      saveTickets();
+      renderConsultantTicketDetail();
+    }
+
+    function applyQuoteTotalToAmount(ticketId) {
+      const t = appState.tickets.find((item) => item.id === ticketId);
+      if (!t) return;
+      const total = (t.quoteItems || []).reduce((sum, item) => sum + (Number(item.amount) || 0), 0);
+      t.amount = total;
+      t.quoteNote = (document.getElementById('quote-note-input')?.value || '').trim();
+      saveTickets();
+      renderConsultantArea();
+      showToast(`Importo dovuto aggiornato a ${formatEuro(total)}.`, 'success');
+    }
+
+    function saveQuoteAndSendRequest(ticketId) {
+      const t = appState.tickets.find((item) => item.id === ticketId);
+      if (!t) return;
+      t.quoteNote = (document.getElementById('quote-note-input')?.value || '').trim();
+      const total = (t.quoteItems || []).reduce((sum, item) => sum + (Number(item.amount) || 0), 0);
+      const customAmt = Number(document.getElementById('detail-amount')?.value);
+      const finalAmount = total > 0 ? total : Math.max(0, customAmt || 0);
+
+      t.amount = finalAmount;
+      if (finalAmount > 0) {
+        t.paymentStatus = 'In attesa di pagamento';
+        t.status = 'In attesa pagamento';
+      } else {
+        t.paymentStatus = 'Gratuito';
+      }
+
+      t.messages.push({
+        sender: 'consultant',
+        author: 'Dott. Emiliano Palumbo',
+        time: formatDateTime(new Date().toISOString()),
+        text: `Preventivo predisposto per la pratica ${t.code}: importo dovuto ${formatEuro(finalAmount)}.${t.quoteNote ? `\nNote: ${t.quoteNote}` : ''}`
+      });
+
+      saveTickets();
+      renderConsultantArea();
+      renderClientTicketsList();
+      showToast(`Preventivo salvato e richiesta di pagamento inviata per ${t.code}.`, 'success');
+    }
+
+    function handleSendConsultantReply(event, ticketId) {
+      event.preventDefault();
+      const t = appState.tickets.find((item) => item.id === ticketId);
+      if (!t) return;
+
+      const textarea = document.getElementById('consultant-reply-text');
+      const text = (textarea?.value || '').trim();
+      if (!text) return;
+
+      t.messages.push({
+        sender: 'consultant',
+        author: 'Dott. Emiliano Palumbo',
+        time: formatDateTime(new Date().toISOString()),
+        text
+      });
+      if (t.status === 'Nuova' || t.status === 'In lavorazione') {
+        t.status = 'Risposta inviata';
+      }
+      textarea.value = '';
+      saveTickets();
+      renderConsultantArea();
+      renderClientTicketsList();
+      showToast(`Risposta inviata per la pratica ${t.code}.`, 'success');
+    }
+
+    // =====================================================================
+    // GESTIONE LISTINO PREZZI NELL'AREA CONSULENTE
+    // =====================================================================
+    function renderConsultantRatesEditor() {
+      const editor = document.getElementById('consultant-rates-editor');
+      if (!editor) return;
+
+      editor.innerHTML = appState.rates
+        .map(
+          (r) => `
+          <div class="rounded-xl bg-alabaster border border-borderstone p-4 space-y-2.5">
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-[10px] font-bold uppercase tracking-wider text-teal">${escapeHtml(CATEGORY_LABELS[r.category] || r.category)}</span>
+              <button type="button" onclick="deleteRateItem('${r.id}')" class="text-xs font-semibold text-crimson hover:underline cursor-pointer">
+                Elimina
+              </button>
+            </div>
+            <input
+              type="text"
+              value="${escapeHtml(r.title)}"
+              onchange="updateRateField('${r.id}', 'title', this.value)"
+              class="w-full rounded-lg border border-borderstone bg-surface px-3 py-1.5 text-xs sm:text-sm font-bold text-navy"
+            />
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2">
+              <div>
+                <label class="block text-[10px] font-semibold text-muted mb-0.5">Importo (€)</label>
+                <input
+                  type="number"
+                  min="0"
+                  step="5"
+                  value="${Number(r.amount) || 0}"
+                  onchange="updateRateField('${r.id}', 'amount', Number(this.value) || 0)"
+                  class="w-full rounded-lg border border-borderstone bg-surface px-2.5 py-1.5 text-xs font-bold text-navy"
+                />
+              </div>
+              <div class="sm:col-span-2">
+                <label class="block text-[10px] font-semibold text-muted mb-0.5">Nota</label>
+                <input
+                  type="text"
+                  value="${escapeHtml(r.note || '')}"
+                  onchange="updateRateField('${r.id}', 'note', this.value)"
+                  class="w-full rounded-lg border border-borderstone bg-surface px-2.5 py-1.5 text-xs text-ink"
+                />
+              </div>
+            </div>
+          </div>
+        `
+        )
+        .join('');
+    }
+
+    function handleAddRateItem(event) {
+      event.preventDefault();
+      const title = document.getElementById('new-rate-title').value.trim();
+      const category = document.getElementById('new-rate-category').value;
+      const amount = Math.max(0, Number(document.getElementById('new-rate-amount').value) || 0);
+      const note = document.getElementById('new-rate-note').value.trim();
+
+      if (!title) return;
+      appState.rates.push({
+        id: `rate_${Date.now()}`,
+        title,
+        category,
+        amount,
+        note: note || 'Voce di listino aggiornata dallo studio.'
+      });
+
+      document.getElementById('new-rate-title').value = '';
+      document.getElementById('new-rate-note').value = '';
+      saveRates();
+      showToast('Nuova voce aggiunta al listino.', 'success');
+    }
+
+    function updateRateField(rateId, field, value) {
+      const r = appState.rates.find((item) => item.id === rateId);
+      if (!r) return;
+      r[field] = value;
+      saveRates();
+      showToast('Listino aggiornato.', 'success');
+    }
+
+    function deleteRateItem(rateId) {
+      appState.rates = appState.rates.filter((item) => item.id !== rateId);
+      saveRates();
+      showToast('Voce rimossa dal listino.', 'success');
+    }
+
+    // =====================================================================
+    // ESPORTAZIONE, IMPORTAZIONE JSON & RIPRISTINO DATI DI ESEMPIO
+    // =====================================================================
+    function exportDataJson() {
+      const payload = {
+        exportedAt: new Date().toISOString(),
+        studio: 'Palumbo Legal & Business Consulting — Dott. Emiliano Palumbo (Olbia)',
+        tickets: appState.tickets,
+        rates: appState.rates,
+        settings: appState.settings
+      };
+      const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `palumbo-legal-backup-${new Date().toISOString().slice(0, 10)}.json`;
+      a.click();
+      URL.revokeObjectURL(url);
+      showToast('Backup JSON esportato.', 'success');
+    }
+
+    function importDataJson(event) {
+      const file = event.target.files?.[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function (e) {
+        try {
+          const parsed = JSON.parse(String(e.target.result || '{}'));
+          if (!Array.isArray(parsed.tickets)) {
+            throw new Error('Formato JSON non valido: manca l’elenco pratiche.');
+          }
+          appState.tickets = parsed.tickets;
+          if (Array.isArray(parsed.rates) && parsed.rates.length > 0) {
+            appState.rates = parsed.rates;
+          }
+          if (parsed.settings && typeof parsed.settings === 'object') {
+            appState.settings = { ...DEFAULT_SETTINGS, ...parsed.settings };
+          }
+          appState.selectedConsultantTicketId = appState.tickets[0]?.id || null;
+          saveTickets();
+          saveRates();
+          saveSettings();
+          syncQuickAccessToggles();
+          renderClientTicketsList();
+          renderConsultantArea();
+          showToast('Dati importati correttamente.', 'success');
+        } catch (err) {
+          console.error(err);
+          showToast(`Errore importazione JSON: ${err.message}`, 'error');
+        }
+      };
+      reader.readAsText(file);
+      event.target.value = '';
+    }
+
+    function resetSampleData() {
+      appState.tickets = buildSampleTickets();
+      appState.rates = JSON.parse(JSON.stringify(DEFAULT_RATES));
+      appState.selectedConsultantTicketId = appState.tickets[0]?.id || null;
+      saveTickets();
+      saveRates();
+      evaluateClientEligibility();
+      renderClientTicketsList();
+      renderConsultantArea();
+      showToast('Dati di esempio ripristinati.', 'success');
+    }
+
+    // =====================================================================
+    // BADGE, FORMATTAZIONE & NOTIFICHE TOAST
+    // =====================================================================
+    function renderStatusBadge(status) {
+      const map = {
+        'Nuova': 'bg-navy/10 text-navy border-navy/20',
+        'In lavorazione': 'bg-teal/15 text-teal border-teal/25',
+        'In attesa pagamento': 'bg-amberpay/15 text-amberpay border-amberpay/30',
+        'Risposta inviata': 'bg-forest/15 text-forest border-forest/25',
+        'Chiusa': 'bg-slate-200 text-slate-700 border-slate-300'
+      };
+      const cls = map[status] || 'bg-slate-100 text-slate-700 border-slate-200';
+      return `<span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold border ${cls}">${escapeHtml(status)}</span>`;
+    }
+
+    function renderPaymentBadge(paymentStatus) {
+      const map = {
+        'Gratuito': 'bg-forest/10 text-forest border-forest/25',
+        'In attesa di pagamento': 'bg-amberpay/15 text-amberpay border-amberpay/30',
+        'Pagato': 'bg-emerald-600 text-white border-emerald-700'
+      };
+      const cls = map[paymentStatus] || 'bg-slate-100 text-slate-700 border-slate-200';
+      return `<span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold border ${cls}">${escapeHtml(paymentStatus)}</span>`;
+    }
+
+    function formatEuro(val) {
+      const num = Number(val) || 0;
+      return new Intl.NumberFormat('it-IT', {
+        style: 'currency',
+        currency: 'EUR',
+        maximumFractionDigits: num % 1 === 0 ? 0 : 2
+      }).format(num);
+    }
+
+    function formatDateTime(isoStr) {
+      try {
+        const d = new Date(isoStr);
+        if (Number.isNaN(d.getTime())) return isoStr || '';
+        return d.toLocaleString('it-IT', {
+          day: '2-digit',
+          month: '2-digit',
+          year: 'numeric',
+          hour: '2-digit',
+          minute: '2-digit'
+        });
+      } catch {
+        return isoStr || '';
+      }
+    }
+
+    function escapeHtml(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function showToast(message, type = 'success') {
+      const container = document.getElementById('toast-container');
+      if (!container) return;
+      const el = document.createElement('div');
+      const isErr = type === 'error';
+      el.className = `pointer-events-auto rounded-xl px-4 py-3 text-xs sm:text-sm font-semibold shadow-elevated border transition-all ${
+        isErr
+          ? 'bg-crimson text-white border-red-900'
+          : 'bg-navy text-white border-gold/60'
+      }`;
+      el.textContent = message;
+      container.appendChild(el);
+
+      setTimeout(() => {
+        el.style.opacity = '0';
+        setTimeout(() => el.remove(), 250);
+      }, 3200);
+    }
+
+    window.addEventListener('DOMContentLoaded', initApp);
+  </script>
+</body>
+</html>
